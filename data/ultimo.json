@@ -2,31 +2,31 @@
   "fuentes": {
     "pizarra": {
       "datos": {
-        "fecha": "2026-11-26",
+        "fecha": "2026-11-27",
         "granos": {
           "soja": {
-            "pesos": 570000,
-            "usd": 357.93,
+            "pesos": 575000,
+            "usd": 360.28,
             "sinCotizacion": false
           },
           "maiz": {
-            "pesos": 270725,
-            "usd": 170,
+            "pesos": 271320,
+            "usd": null,
             "sinCotizacion": false
           },
           "girasol": {
-            "pesos": 748475,
+            "pesos": 742140,
             "usd": null,
             "sinCotizacion": false
           },
           "trigo": {
-            "pesos": 297000,
-            "usd": 186.5,
+            "pesos": 295000,
+            "usd": 184.84,
             "sinCotizacion": false
           }
         }
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "matba": {
       "datos": {
@@ -85,124 +85,124 @@
           ]
         }
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "dolar": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "tipos": {
           "oficial": {
-            "compra": 1575,
-            "venta": 1625,
-            "actualizado": "2026-11-27T18:00:00.000Z"
+            "compra": 1580,
+            "venta": 1630,
+            "actualizado": "2026-11-30T14:00:00.000Z"
           },
           "mayorista": {
-            "compra": 1596,
-            "venta": 1605,
-            "actualizado": "2026-11-26T15:10:00.000Z"
+            "compra": 1598,
+            "venta": 1607,
+            "actualizado": "2026-11-30T13:36:00.000Z"
           },
           "mep": {
-            "compra": 1647.9,
-            "venta": 1661.9,
-            "actualizado": "2026-11-27T20:59:00.000Z"
+            "compra": 1655.3,
+            "venta": 1657,
+            "actualizado": "2026-11-30T17:01:00.000Z"
           },
           "ccl": {
-            "compra": 1748.3,
-            "venta": 1751.3,
-            "actualizado": "2026-11-27T20:59:00.000Z"
+            "compra": 1752.4,
+            "venta": 1753,
+            "actualizado": "2026-11-30T17:01:00.000Z"
           },
           "blue": {
-            "compra": 1675,
-            "venta": 1695,
-            "actualizado": "2026-11-27T20:59:00.000Z"
+            "compra": 1660,
+            "venta": 1680,
+            "actualizado": "2026-11-30T17:01:00.000Z"
           },
           "tarjeta": {
-            "compra": 2047.5,
-            "venta": 2112.5,
-            "actualizado": "2026-11-27T18:00:00.000Z"
+            "compra": 2054,
+            "venta": 2119,
+            "actualizado": "2026-11-30T14:00:00.000Z"
           },
           "cripto": {
-            "compra": 1734.29,
-            "venta": 1742.22,
-            "actualizado": "2026-11-27T20:59:00.000Z"
+            "compra": 1746.45,
+            "venta": 1750.07,
+            "actualizado": "2026-11-30T17:01:00.000Z"
           }
         }
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-11-27",
-                "min": 15.4,
-                "max": 27.6,
-                "lluviaMm": 0.2,
-                "probLluvia": 25,
-                "codigo": 51,
-                "helada": false
-              },
-              {
-                "fecha": "2026-11-28",
-                "min": 16.4,
-                "max": 29.6,
-                "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 3,
-                "helada": false
-              },
-              {
-                "fecha": "2026-11-29",
-                "min": 19.8,
-                "max": 29.9,
-                "lluviaMm": 0.9,
-                "probLluvia": 35,
-                "codigo": 53,
-                "helada": false
-              },
-              {
                 "fecha": "2026-11-30",
-                "min": 19.4,
-                "max": 31.5,
-                "lluviaMm": 0,
-                "probLluvia": 22,
-                "codigo": 3,
+                "min": 20.3,
+                "max": 31.6,
+                "lluviaMm": 9.6,
+                "probLluvia": 84,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-01",
                 "min": 19.7,
-                "max": 30.9,
-                "lluviaMm": 5.4,
-                "probLluvia": 79,
-                "codigo": 95,
+                "max": 29,
+                "lluviaMm": 1.2,
+                "probLluvia": 77,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-02",
-                "min": 17.8,
-                "max": 26.3,
+                "min": 16.1,
+                "max": 22.3,
                 "lluviaMm": 0,
-                "probLluvia": 37,
+                "probLluvia": 12,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-03",
-                "min": 15.1,
-                "max": 26.3,
+                "min": 14,
+                "max": 24.9,
                 "lluviaMm": 0,
-                "probLluvia": 31,
+                "probLluvia": 4,
+                "codigo": 3,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-04",
+                "min": 15.1,
+                "max": 27.1,
+                "lluviaMm": 0,
+                "probLluvia": 6,
+                "codigo": 3,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-05",
+                "min": 19.4,
+                "max": 31.7,
+                "lluviaMm": 0.9,
+                "probLluvia": 55,
+                "codigo": 51,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-06",
+                "min": 15.7,
+                "max": 31.4,
+                "lluviaMm": 0,
+                "probLluvia": 20,
                 "codigo": 3,
                 "helada": false
               }
             ],
-            "lluviaTotal": 6.5,
+            "lluviaTotal": 11.7,
             "hayHelada": false
           },
           {
@@ -210,127 +210,127 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-11-27",
-                "min": 17.4,
-                "max": 27.6,
-                "lluviaMm": 1.1,
-                "probLluvia": 39,
-                "codigo": 51,
-                "helada": false
-              },
-              {
-                "fecha": "2026-11-28",
-                "min": 17.5,
-                "max": 30.1,
-                "lluviaMm": 0,
-                "probLluvia": 0,
-                "codigo": 3,
-                "helada": false
-              },
-              {
-                "fecha": "2026-11-29",
-                "min": 19.4,
-                "max": 31.2,
-                "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 3,
-                "helada": false
-              },
-              {
                 "fecha": "2026-11-30",
-                "min": 19.6,
-                "max": 33.1,
-                "lluviaMm": 0,
-                "probLluvia": 8,
-                "codigo": 3,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-01",
-                "min": 20.5,
-                "max": 31.2,
-                "lluviaMm": 16.4,
-                "probLluvia": 68,
+                "min": 20.6,
+                "max": 32.6,
+                "lluviaMm": 4.3,
+                "probLluvia": 55,
                 "codigo": 95,
                 "helada": false
               },
               {
+                "fecha": "2026-12-01",
+                "min": 20.3,
+                "max": 30.2,
+                "lluviaMm": 0.9,
+                "probLluvia": 76,
+                "codigo": 51,
+                "helada": false
+              },
+              {
                 "fecha": "2026-12-02",
-                "min": 18.7,
-                "max": 26.6,
+                "min": 17,
+                "max": 23.5,
                 "lluviaMm": 0,
-                "probLluvia": 26,
+                "probLluvia": 18,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-03",
-                "min": 15.2,
-                "max": 26.4,
+                "min": 13.7,
+                "max": 26.1,
+                "lluviaMm": 0,
+                "probLluvia": 3,
+                "codigo": 3,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-04",
+                "min": 15.4,
+                "max": 28,
                 "lluviaMm": 0,
                 "probLluvia": 10,
                 "codigo": 3,
                 "helada": false
+              },
+              {
+                "fecha": "2026-12-05",
+                "min": 18.6,
+                "max": 31.3,
+                "lluviaMm": 11.1,
+                "probLluvia": 34,
+                "codigo": 81,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-06",
+                "min": 17.3,
+                "max": 33.6,
+                "lluviaMm": 0,
+                "probLluvia": 29,
+                "codigo": 0,
+                "helada": false
               }
             ],
-            "lluviaTotal": 17.5,
+            "lluviaTotal": 16.3,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "titulares": [
           {
-            "titulo": "Paridad de importación con una cosecha que aún no finalizó: en Brasil el precio del trigo es hasta un 50 % más elevado que en la Argentina",
-            "link": "https://bichosdecampo.com/paridad-de-importacion-con-una-cosecha-que-aun-no-finalizo-en-brasil-el-precio-del-trigo-es-hasta-un-50-mas-elevado-que-en-la-argentina/",
-            "fecha": "2026-11-27T23:42:34.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Monsanto, no te tenemos miedo: Argentina aprobó otra soja transgénica y se confirma que, también en el desarrollo de biotecnología agrícola, los chinos ya están entre nosotros",
-            "link": "https://bichosdecampo.com/monsanto-no-te-tenemos-miedo-argentina-aprobo-otra-soja-transgenica-y-se-confirma-que-tambien-en-el-desarrollo-de-biotecnologia-agricola-los-chinos-ya-estan-entre-nosotros/",
-            "fecha": "2026-11-27T23:13:19.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Inscriben una nueva variedad de soja tolerante a tres herbicidas",
-            "link": "https://www.lanacion.com.ar/economia/campo/inscriben-una-nueva-variedad-de-soja-tolerante-a-tres-herbicidas-nid27112026/",
-            "fecha": "2026-11-27T22:59:43.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "“Carne dopada”: la frase de Emmanuel Macron que generó un revuelo en el Mercosur y una contundente respuesta",
-            "link": "https://www.lanacion.com.ar/economia/campo/carne-dopada-la-frase-de-emmanuel-macron-que-genero-un-revuelo-en-el-mercosur-y-una-contundente-nid27112026/",
-            "fecha": "2026-11-27T22:20:50.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "Luis Caputo destacó que las exportaciones del agro alcanzaron en octubre un nuevo récord histórico de US$ 5.717 millones",
-            "link": "https://www.clarin.com/rural/luis-caputo-destaco-exportaciones-agro-alcanzaron-octubre-nuevo-record-historico-us-5717-millones_0_2jH8djV6wG.html",
-            "fecha": "2026-11-27T21:15:25.000Z",
-            "fuente": "Clarín Rural"
-          },
-          {
-            "titulo": "Otro cruce con Europa: Macron dijo que Brasil exporta carne “dopada” y los ruralistas del Mercosur le salieron al cruce",
-            "link": "https://www.infocampo.com.ar/otro-cruce-con-europa-macron-dijo-que-brasil-exporta-carne-dopada-y-los-ruralistas-del-mercosur-le-salieron-al-cruce/",
-            "fecha": "2026-11-27T20:15:08.000Z",
+            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 30 noviembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-30-noviembre-2026/",
+            "fecha": "2026-11-30T17:45:57.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "La crisis de Pauny sigue: sin una salida propia, negocian con dos potenciales inversores",
-            "link": "https://www.infocampo.com.ar/la-crisis-de-pauny-sigue-sin-una-salida-propia-negocian-con-dos-potenciales-inversores/",
-            "fecha": "2026-11-27T19:26:38.000Z",
+            "titulo": "Interés de exportadores: Bunge, la Unión Agrícola de Avellaneda y Buyatti salieron a disputar los activos estratégicos de una algodonera",
+            "link": "https://www.lanacion.com.ar/economia/campo/interes-de-exportadores-bunge-la-union-agricola-de-avellaneda-y-buyatti-salieron-a-disputar-los-nid30112026/",
+            "fecha": "2026-11-30T17:04:23.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "EUDR: Casi la mitad de la superficie argentina de soja ya está dada de alta en la plataforma Visec",
+            "link": "https://bichosdecampo.com/eudr-casi-la-mitad-de-la-superficie-argentina-de-soja-ya-esta-dada-de-alta-en-la-plataforma-visec/",
+            "fecha": "2026-11-30T16:50:11.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Después de bombardearse entre ellos, Mendoza y los intendentes del sur acordaron financiar la lucha aérea antigranizo, un acuerdo que llega con varias tormentas de demora",
+            "link": "https://bichosdecampo.com/despues-de-bombardearse-entre-ellos-mendoza-y-los-intendentes-del-sur-acordaron-financiar-la-lucha-aerea-antigranizo-un-acuerdo-que-llega-con-varias-tormentas-de-demora/",
+            "fecha": "2026-11-30T16:30:03.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Cuando el combustible cambia las cuentas del agro",
+            "link": "https://www.todoagro.com.ar/cuando-el-combustible-cambia-las-cuentas-del-agro/",
+            "fecha": "2026-11-30T15:47:40.000Z",
+            "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "Un sobrecosto en plena siembra y cosecha: los productores argentinos pagan el gasoil más caro de Latinoamérica",
+            "link": "https://www.infocampo.com.ar/un-sobrecosto-en-plena-siembra-y-cosecha-los-productores-argentinos-pagan-el-gasoil-mas-caro-de-latinoamerica/",
+            "fecha": "2026-11-30T14:57:54.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "El trigo empieza a mostrar sus cartas: los primeros rindes sorprenden en la región núcleo",
-            "link": "https://www.todoagro.com.ar/el-trigo-empieza-a-mostrar-sus-cartas-los-primeros-rindes-sorprenden-en-la-region-nucleo/",
-            "fecha": "2026-11-27T18:34:19.000Z",
+            "titulo": "A los 47 años, Alejandra Gribaldo repasa una trayectoria en ascenso en un gigante agroindustrial: “Entré con un puesto más chiquito y tomé más responsabilidades”",
+            "link": "https://www.lanacion.com.ar/economia/campo/a-los-47-anos-alejandra-gribaldo-repasa-una-trayectoria-en-ascenso-en-un-gigante-agroindustrial-nid30112026/",
+            "fecha": "2026-11-30T14:48:13.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
+            "link": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
+            "fecha": "2026-11-30T14:26:38.000Z",
             "fuente": "TodoAgro"
           }
         ],
@@ -338,32 +338,32 @@
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.6625,
-            "usdTonelada": 465.26710124999994
+            "usdBushel": 12.625,
+            "usdTonelada": 463.8892125
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.63,
-            "usdTonelada": 182.27337699999998
+            "usdBushel": 4.57,
+            "usdTonelada": 179.911303
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.91,
-            "usdTonelada": 217.15526699999998
+            "usdBushel": 5.8875,
+            "usdTonelada": 216.32853375
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     },
     "enso": {
       "datos": {
@@ -471,11 +471,6 @@
         ],
         "nino34Semanal": [
           {
-            "fecha": "2026-09-02",
-            "nino34": 2.8,
-            "nino12": 4.4
-          },
-          {
             "fecha": "2026-09-09",
             "nino34": 2.8,
             "nino12": 4.6
@@ -518,7 +513,7 @@
           {
             "fecha": "2026-11-04",
             "nino34": 3.3,
-            "nino12": 5.6
+            "nino12": 5.5
           },
           {
             "fecha": "2026-11-11",
@@ -529,11 +524,16 @@
             "fecha": "2026-11-18",
             "nino34": 3.3,
             "nino12": 5.7
+          },
+          {
+            "fecha": "2026-11-25",
+            "nino34": 3.4,
+            "nino12": 5.9
           }
         ],
         "faseActual": "nino",
         "intensidadActual": "muy fuerte",
-        "anomActual": 3.3,
+        "anomActual": 3.4,
         "alerta": "El Niño Advisory",
         "estadoTexto": "El Niño en curso",
         "sinopsis": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-11-28T00:56:00.889Z"
+      "obtenido": "2026-11-30T17:59:31.372Z"
     }
   }
 }
