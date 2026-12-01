@@ -2,133 +2,133 @@
   "fuentes": {
     "pizarra": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "granos": {
           "soja": {
-            "pesos": 575000,
-            "usd": 360.28,
+            "pesos": 570000,
+            "usd": 356.03,
             "sinCotizacion": false
           },
           "maiz": {
-            "pesos": 271320,
-            "usd": null,
+            "pesos": 272200,
+            "usd": 170.02,
             "sinCotizacion": false
           },
           "girasol": {
-            "pesos": 742140,
+            "pesos": 728460,
             "usd": null,
             "sinCotizacion": false
           },
           "trigo": {
-            "pesos": 295000,
-            "usd": 184.84,
+            "pesos": 291390,
+            "usd": 182,
             "sinCotizacion": false
           }
         }
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     },
     "matba": {
       "datos": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-30",
         "granos": {
           "soja": [
             {
               "posicion": "MAY27",
-              "usdTonelada": 346.9,
-              "fecha": "2026-11-27"
+              "usdTonelada": 344,
+              "fecha": "2026-11-30"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 356.9,
-              "fecha": "2026-11-27"
+              "usdTonelada": 354,
+              "fecha": "2026-11-30"
             },
             {
               "posicion": "NOV27",
-              "usdTonelada": 368.5,
-              "fecha": "2026-11-27"
+              "usdTonelada": 366.5,
+              "fecha": "2026-11-30"
             }
           ],
           "maiz": [
             {
-              "posicion": "DIC26",
-              "usdTonelada": 176,
-              "fecha": "2026-11-27"
-            },
-            {
               "posicion": "ABR27",
-              "usdTonelada": 183.5,
-              "fecha": "2026-11-27"
+              "usdTonelada": 184.5,
+              "fecha": "2026-11-30"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 184.9,
-              "fecha": "2026-11-27"
+              "usdTonelada": 185.1,
+              "fecha": "2026-11-30"
+            },
+            {
+              "posicion": "DIC27",
+              "usdTonelada": 194.5,
+              "fecha": "2026-11-30"
             }
           ],
           "trigo": [
             {
-              "posicion": "DIC26",
-              "usdTonelada": 198,
-              "fecha": "2026-11-27"
-            },
-            {
               "posicion": "ENE27",
-              "usdTonelada": 210,
-              "fecha": "2026-11-27"
+              "usdTonelada": 209.4,
+              "fecha": "2026-11-30"
             },
             {
               "posicion": "JUL27",
               "usdTonelada": 222,
-              "fecha": "2026-11-27"
+              "fecha": "2026-11-30"
+            },
+            {
+              "posicion": "DIC27",
+              "usdTonelada": 210,
+              "fecha": "2026-11-30"
             }
           ]
         }
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     },
     "dolar": {
       "datos": {
-        "fecha": "2026-11-30",
+        "fecha": "2026-12-01",
         "tipos": {
           "oficial": {
             "compra": 1580,
             "venta": 1630,
-            "actualizado": "2026-11-30T14:00:00.000Z"
+            "actualizado": "2026-12-01T10:00:00.000Z"
           },
           "mayorista": {
-            "compra": 1598,
-            "venta": 1607,
-            "actualizado": "2026-11-30T13:36:00.000Z"
+            "compra": 1601,
+            "venta": 1610,
+            "actualizado": "2026-12-01T09:48:00.000Z"
           },
           "mep": {
-            "compra": 1655.3,
-            "venta": 1657,
-            "actualizado": "2026-11-30T17:01:00.000Z"
+            "compra": 1652.3,
+            "venta": 1668.4,
+            "actualizado": "2026-12-01T12:57:00.000Z"
           },
           "ccl": {
-            "compra": 1752.4,
-            "venta": 1753,
-            "actualizado": "2026-11-30T17:01:00.000Z"
+            "compra": 1749.3,
+            "venta": 1752.6,
+            "actualizado": "2026-12-01T12:57:00.000Z"
           },
           "blue": {
             "compra": 1660,
             "venta": 1680,
-            "actualizado": "2026-11-30T17:01:00.000Z"
+            "actualizado": "2026-12-01T12:57:00.000Z"
           },
           "tarjeta": {
             "compra": 2054,
             "venta": 2119,
-            "actualizado": "2026-11-30T14:00:00.000Z"
+            "actualizado": "2026-12-01T10:00:00.000Z"
           },
           "cripto": {
-            "compra": 1746.45,
-            "venta": 1750.07,
-            "actualizado": "2026-11-30T17:01:00.000Z"
+            "compra": 1723.69,
+            "venta": 1731.41,
+            "actualizado": "2026-12-01T12:57:00.000Z"
           }
         }
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     },
     "clima": {
       "datos": {
@@ -283,87 +283,87 @@
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-11-30",
+        "fecha": "2026-12-01",
         "titulares": [
           {
-            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 30 noviembre 2026",
-            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-30-noviembre-2026/",
-            "fecha": "2026-11-30T17:45:57.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Interés de exportadores: Bunge, la Unión Agrícola de Avellaneda y Buyatti salieron a disputar los activos estratégicos de una algodonera",
-            "link": "https://www.lanacion.com.ar/economia/campo/interes-de-exportadores-bunge-la-union-agricola-de-avellaneda-y-buyatti-salieron-a-disputar-los-nid30112026/",
-            "fecha": "2026-11-30T17:04:23.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "EUDR: Casi la mitad de la superficie argentina de soja ya está dada de alta en la plataforma Visec",
-            "link": "https://bichosdecampo.com/eudr-casi-la-mitad-de-la-superficie-argentina-de-soja-ya-esta-dada-de-alta-en-la-plataforma-visec/",
-            "fecha": "2026-11-30T16:50:11.000Z",
+            "titulo": "A un mes de que comiencen a regir las exigencias europeas contra la deforestación, ¿qué ventajas ofrece la certificación forestal para los productores argentinos?",
+            "link": "https://bichosdecampo.com/a-un-mes-de-que-comiencen-a-regir-las-exigencias-europeas-contra-la-deforestacion-que-ventajas-ofrece-la-certificacion-forestal-para-los-productores-argentinos/",
+            "fecha": "2026-12-01T13:23:46.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Después de bombardearse entre ellos, Mendoza y los intendentes del sur acordaron financiar la lucha aérea antigranizo, un acuerdo que llega con varias tormentas de demora",
-            "link": "https://bichosdecampo.com/despues-de-bombardearse-entre-ellos-mendoza-y-los-intendentes-del-sur-acordaron-financiar-la-lucha-aerea-antigranizo-un-acuerdo-que-llega-con-varias-tormentas-de-demora/",
-            "fecha": "2026-11-30T16:30:03.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Cuando el combustible cambia las cuentas del agro",
-            "link": "https://www.todoagro.com.ar/cuando-el-combustible-cambia-las-cuentas-del-agro/",
-            "fecha": "2026-11-30T15:47:40.000Z",
+            "titulo": "La confianza del agro cayó por segundo relevamiento consecutivo y la lechería quedó en terreno pesimista",
+            "link": "https://www.todoagro.com.ar/la-confianza-del-agro-cayo-por-segundo-relevamiento-consecutivo-y-la-lecheria-quedo-en-terreno-pesimista/",
+            "fecha": "2026-12-01T13:21:56.000Z",
             "fuente": "TodoAgro"
           },
           {
-            "titulo": "Un sobrecosto en plena siembra y cosecha: los productores argentinos pagan el gasoil más caro de Latinoamérica",
-            "link": "https://www.infocampo.com.ar/un-sobrecosto-en-plena-siembra-y-cosecha-los-productores-argentinos-pagan-el-gasoil-mas-caro-de-latinoamerica/",
-            "fecha": "2026-11-30T14:57:54.000Z",
+            "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 1 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-1-diciembre-2026/",
+            "fecha": "2026-12-01T13:10:08.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "A los 47 años, Alejandra Gribaldo repasa una trayectoria en ascenso en un gigante agroindustrial: “Entré con un puesto más chiquito y tomé más responsabilidades”",
-            "link": "https://www.lanacion.com.ar/economia/campo/a-los-47-anos-alejandra-gribaldo-repasa-una-trayectoria-en-ascenso-en-un-gigante-agroindustrial-nid30112026/",
-            "fecha": "2026-11-30T14:48:13.000Z",
+            "titulo": "Preocupación empresaria: el empleo en la industria maderera cayó más de un 8% y el 65% de las pymes vendió menos",
+            "link": "https://www.lanacion.com.ar/economia/campo/preocupacion-empresaria-el-empleo-en-la-industria-maderera-cayo-mas-de-un-8-y-el-65-de-las-pymes-nid01122026/",
+            "fecha": "2026-12-01T12:57:34.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "La agricultura cambió el balance del agua: las napas subieron y hay 305.000 hectáreas en riesgo",
-            "link": "https://www.todoagro.com.ar/la-agricultura-cambio-el-balance-del-agua-las-napas-subieron-y-hay-305-000-hectareas-en-riesgo/",
-            "fecha": "2026-11-30T14:26:38.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "¿Adiós a la bolsa por kilos?: una empresa busca cambiar la forma de vender semillas de soja",
+            "link": "https://www.infocampo.com.ar/chau-a-la-bolsa-por-kilos-una-semillera-busca-cambiar-la-forma-de-vender-semillas-de-soja/",
+            "fecha": "2026-12-01T12:56:47.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "La vaca lechera también juega el partido de la carne: El sistema de cruzamientos Beef on Dairy ya se usa en más del 60% de los tambos de Estados Unidos y genera terneros de hasta 1.500 dólares",
+            "link": "https://bichosdecampo.com/la-vaca-lechera-tambien-juega-el-partido-de-la-carne-el-sistema-de-cruzamientos-beef-on-dairy-ya-se-usa-en-mas-del-60-de-los-tambos-de-estados-unidos-y-genera-terneros-de-hasta-1-500-dolares/",
+            "fecha": "2026-12-01T12:45:35.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Feroz incendio: se quemaron dos cosechadoras y 165 hectáreas mientras cosechaban trigo",
+            "link": "https://www.lanacion.com.ar/economia/campo/feroz-incendio-se-quemaron-dos-cosechadoras-y-165-hectareas-mientras-cosechaban-trigo-nid30112026/",
+            "fecha": "2026-12-01T12:39:01.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Cómo evolucionaron las vacas del tambo y qué tecnologías permiten aprovechar todo su potencial",
+            "link": "https://www.clarin.com/rural/evolucionaron-vacas-tambo-tecnologias-permiten-aprovechar-potencial_0_FmgsTST0m9.html",
+            "fecha": "2026-12-01T09:17:23.000Z",
+            "fuente": "Clarín Rural"
           }
         ],
         "errores": [
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-11-30",
+        "fecha": "2026-12-01",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.625,
-            "usdTonelada": 463.8892125
+            "usdBushel": 12.6475,
+            "usdTonelada": 464.71594575
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.57,
-            "usdTonelada": 179.911303
+            "usdBushel": 4.6,
+            "usdTonelada": 181.09233999999998
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.8875,
-            "usdTonelada": 216.32853375
+            "usdBushel": 5.96,
+            "usdTonelada": 218.992452
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-11-30T17:59:31.372Z"
+      "obtenido": "2026-12-01T13:33:45.577Z"
     }
   }
 }
