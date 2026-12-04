@@ -26,66 +26,66 @@
           }
         }
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "matba": {
       "datos": {
-        "fecha": "2026-12-02",
+        "fecha": "2026-12-03",
         "granos": {
           "soja": [
             {
               "posicion": "MAY27",
-              "usdTonelada": 347,
-              "fecha": "2026-12-02"
+              "usdTonelada": 346,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 356.6,
-              "fecha": "2026-12-02"
+              "usdTonelada": 355.8,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "NOV27",
-              "usdTonelada": 368.1,
-              "fecha": "2026-12-02"
+              "usdTonelada": 367,
+              "fecha": "2026-12-03"
             }
           ],
           "maiz": [
             {
               "posicion": "ABR27",
-              "usdTonelada": 185.5,
-              "fecha": "2026-12-02"
+              "usdTonelada": 187.9,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 186.9,
-              "fecha": "2026-12-02"
+              "usdTonelada": 188.7,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "DIC27",
-              "usdTonelada": 197.5,
-              "fecha": "2026-12-02"
+              "usdTonelada": 199.5,
+              "fecha": "2026-12-03"
             }
           ],
           "trigo": [
             {
               "posicion": "ENE27",
-              "usdTonelada": 213.5,
-              "fecha": "2026-12-02"
+              "usdTonelada": 211.7,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 227.5,
-              "fecha": "2026-12-02"
+              "usdTonelada": 226.5,
+              "fecha": "2026-12-03"
             },
             {
               "posicion": "DIC27",
-              "usdTonelada": 217,
-              "fecha": "2026-12-02"
+              "usdTonelada": 219.5,
+              "fecha": "2026-12-03"
             }
           ]
         }
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "dolar": {
       "datos": {
@@ -94,7 +94,7 @@
           "oficial": {
             "compra": 1595,
             "venta": 1645,
-            "actualizado": "2026-12-03T16:00:00.000Z"
+            "actualizado": "2026-12-03T18:55:00.000Z"
           },
           "mayorista": {
             "compra": 1609,
@@ -102,55 +102,46 @@
             "actualizado": "2026-12-03T15:33:00.000Z"
           },
           "mep": {
-            "compra": 1653.6,
-            "venta": 1656.7,
-            "actualizado": "2026-12-03T18:57:00.000Z"
+            "compra": 1644.2,
+            "venta": 1662.3,
+            "actualizado": "2026-12-04T12:00:00.000Z"
           },
           "ccl": {
-            "compra": 1750.1,
-            "venta": 1750.7,
-            "actualizado": "2026-12-03T18:57:00.000Z"
+            "compra": 1747.7,
+            "venta": 1750.6,
+            "actualizado": "2026-12-04T12:00:00.000Z"
           },
           "blue": {
             "compra": 1645,
             "venta": 1665,
-            "actualizado": "2026-12-03T18:57:00.000Z"
+            "actualizado": "2026-12-04T12:00:00.000Z"
           },
           "tarjeta": {
             "compra": 2073.5,
             "venta": 2138.5,
-            "actualizado": "2026-12-03T16:00:00.000Z"
+            "actualizado": "2026-12-03T18:55:00.000Z"
           },
           "cripto": {
-            "compra": 1744.87,
-            "venta": 1748.75,
-            "actualizado": "2026-12-03T18:57:00.000Z"
+            "compra": 1743.32,
+            "venta": 1747.43,
+            "actualizado": "2026-12-04T12:00:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-04",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-03",
-                "min": 13.5,
-                "max": 21.1,
-                "lluviaMm": 0,
-                "probLluvia": 0,
-                "codigo": 3,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-04",
-                "min": 14.9,
-                "max": 25,
+                "min": 15.1,
+                "max": 24.8,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -159,50 +150,59 @@
               {
                 "fecha": "2026-12-05",
                 "min": 16.3,
-                "max": 27.4,
-                "lluviaMm": 0.2,
-                "probLluvia": 6,
+                "max": 26.8,
+                "lluviaMm": 0.1,
+                "probLluvia": 14,
                 "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-06",
-                "min": 16.6,
-                "max": 30.8,
-                "lluviaMm": 0.3,
-                "probLluvia": 15,
-                "codigo": 51,
+                "min": 17.1,
+                "max": 31.5,
+                "lluviaMm": 0,
+                "probLluvia": 17,
+                "codigo": 2,
                 "helada": false
               },
               {
                 "fecha": "2026-12-07",
-                "min": 19.4,
-                "max": 31.9,
-                "lluviaMm": 3,
-                "probLluvia": 61,
-                "codigo": 55,
+                "min": 19.6,
+                "max": 31.8,
+                "lluviaMm": 0.8,
+                "probLluvia": 47,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-08",
-                "min": 19.2,
-                "max": 29.7,
-                "lluviaMm": 3.9,
-                "probLluvia": 78,
-                "codigo": 55,
+                "min": 18.1,
+                "max": 26.5,
+                "lluviaMm": 6.6,
+                "probLluvia": 73,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-09",
-                "min": 18.7,
-                "max": 29.8,
-                "lluviaMm": 3,
-                "probLluvia": 51,
+                "min": 16.5,
+                "max": 28.5,
+                "lluviaMm": 0.9,
+                "probLluvia": 71,
                 "codigo": 51,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-10",
+                "min": 15.7,
+                "max": 29.5,
+                "lluviaMm": 0,
+                "probLluvia": 38,
+                "codigo": 3,
                 "helada": false
               }
             ],
-            "lluviaTotal": 10.4,
+            "lluviaTotal": 8.4,
             "hayHelada": false
           },
           {
@@ -210,172 +210,169 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-03",
-                "min": 13.8,
-                "max": 24.1,
-                "lluviaMm": 0,
-                "probLluvia": 4,
-                "codigo": 3,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-04",
-                "min": 14.9,
-                "max": 25.9,
+                "min": 15.2,
+                "max": 25.2,
                 "lluviaMm": 0,
-                "probLluvia": 2,
+                "probLluvia": 0,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-05",
                 "min": 16.6,
-                "max": 28.7,
-                "lluviaMm": 0.4,
-                "probLluvia": 5,
-                "codigo": 51,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-06",
-                "min": 17.5,
-                "max": 32,
-                "lluviaMm": 0.2,
+                "max": 27.8,
+                "lluviaMm": 0.1,
                 "probLluvia": 9,
                 "codigo": 51,
                 "helada": false
               },
               {
+                "fecha": "2026-12-06",
+                "min": 17.7,
+                "max": 31.8,
+                "lluviaMm": 0,
+                "probLluvia": 10,
+                "codigo": 3,
+                "helada": false
+              },
+              {
                 "fecha": "2026-12-07",
-                "min": 20.2,
+                "min": 20.3,
                 "max": 33.2,
                 "lluviaMm": 0,
-                "probLluvia": 33,
+                "probLluvia": 18,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-08",
-                "min": 20,
-                "max": 33.4,
-                "lluviaMm": 0.3,
-                "probLluvia": 61,
-                "codigo": 51,
+                "min": 18.9,
+                "max": 29.8,
+                "lluviaMm": 3,
+                "probLluvia": 58,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-09",
-                "min": 20.3,
-                "max": 31.6,
-                "lluviaMm": 1.5,
-                "probLluvia": 55,
+                "min": 18.4,
+                "max": 30.6,
+                "lluviaMm": 2.4,
+                "probLluvia": 67,
                 "codigo": 53,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-10",
+                "min": 17.1,
+                "max": 30.5,
+                "lluviaMm": 0,
+                "probLluvia": 24,
+                "codigo": 3,
                 "helada": false
               }
             ],
-            "lluviaTotal": 2.4000000000000004,
+            "lluviaTotal": 5.5,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-04",
         "titulares": [
           {
-            "titulo": "La máquina de comer granos: Según Coninagro, el maíz y el trigo deben entregar 20% más que el promedio de los últimos cinco años para pagar el flete",
-            "link": "https://bichosdecampo.com/la-maquina-de-comer-granos-segun-coninagro-el-maiz-y-el-trigo-deben-entregar-20-mas-que-el-promedio-de-los-ultimos-cinco-anos-para-pagar-el-flete/",
-            "fecha": "2026-12-03T19:08:04.000Z",
-            "fuente": "Bichos de Campo"
+            "titulo": "Más de 300 quesos de 80 empresas participaron del Concurso Nacional de Quesos de la Región Centro",
+            "link": "https://www.todoagro.com.ar/mas-de-300-quesos-de-80-empresas-participaron-del-concurso-nacional-de-quesos-de-la-region-centro/",
+            "fecha": "2026-12-04T12:22:52.000Z",
+            "fuente": "TodoAgro"
           },
           {
-            "titulo": "Mientras sigue con las máquinas apagadas, Pauny aceptó reincorporar a tres trabajadores despedidos por reclamar y admite que negocia con un inversor para vender la empresa",
-            "link": "https://bichosdecampo.com/mientras-sigue-con-las-maquinas-apagadas-pauny-acepto-reincorporar-a-tres-trabajadores-despedidos-por-reclamar-y-admite-que-negocia-con-un-inversor-para-vender-la-empresa/",
-            "fecha": "2026-12-03T19:00:27.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Panzón, con espinas y flores rosas: el palo borracho, el árbol más raro de las ciudades argentinas",
-            "link": "https://www.infocampo.com.ar/palo-borracho-caracteristicas-floracion-espinas/",
-            "fecha": "2026-12-03T18:22:24.000Z",
+            "titulo": "Barbechos contra reloj: una nueva formulación acelera el control de las malezas difíciles",
+            "link": "https://www.infocampo.com.ar/barbechos-contra-reloj-una-nueva-formulacion-acelera-el-control-de-las-malezas-dificiles/",
+            "fecha": "2026-12-04T12:13:05.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "Orden judicial: se aprobó la venta de activos por más de US$9,5 millones de una algodonera en quiebra",
-            "link": "https://www.lanacion.com.ar/economia/orden-judicial-se-aprobo-la-venta-de-activos-por-mas-de-us95-millones-de-una-algodonera-en-quiebra-nid03122026/",
-            "fecha": "2026-12-03T17:41:37.000Z",
+            "titulo": "Suelos saturados y enfermedades foliares: el dron, aliado clave de la pulverización en un año Niño",
+            "link": "https://www.infocampo.com.ar/suelos-saturados-y-enfermedades-foliares-el-dron-aliado-clave-de-la-pulverizacion-en-un-ano-nino/",
+            "fecha": "2026-12-04T12:08:16.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "“No hay apuro con el tiempo”: cierra 2026 sin una nueva ley de semillas en el Congreso",
+            "link": "https://www.lanacion.com.ar/economia/campo/no-hay-apuro-con-el-tiempo-cierra-2026-sin-una-nueva-ley-de-semillas-en-el-congreso-nid04122026/",
+            "fecha": "2026-12-04T11:41:20.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 3 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-3-diciembre-2026/",
-            "fecha": "2026-12-03T17:31:18.000Z",
-            "fuente": "Infocampo"
+            "titulo": "Se retira de la Argentina: la multinacional inglesa Finlays vendió su exportadora de té a un gigante de Sri Lanka",
+            "link": "https://www.lanacion.com.ar/economia/campo/se-va-de-la-argentina-la-multinacional-inglesa-finlays-vendio-su-productora-de-te-a-un-gigante-de-nid03122026/",
+            "fecha": "2026-12-04T11:07:53.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Pauny, a la deriva: aseguran que hay negociaciones para vender la empresa",
+            "link": "https://www.clarin.com/rural/principal-empresa-nacional-tractores-deriva-hace-mes-produccion-paralizada-fabrica-sigue-tomada-trabajadores_0_K1dwJWSMO3.html",
+            "fecha": "2026-12-03T20:30:17.000Z",
+            "fuente": "Clarín Rural"
+          },
+          {
+            "titulo": "Colza: contratos que aseguran la compra de la cosecha y precios atados al mercado europeo",
+            "link": "https://www.todoagro.com.ar/el-negocio-de-la-colza-contratos-a-cosecha-precios-de-referencia-y-un-crecimiento-sostenido-en-argentina/",
+            "fecha": "2026-12-03T20:28:33.000Z",
+            "fuente": "TodoAgro"
           },
           {
             "titulo": "La Justicia aprobó la venta de activos de la algodonera quebrada de la familia Vicentin por casi de US$ 9,6 millones",
             "link": "https://www.clarin.com/rural/justicia-aprobo-venta-activos-algodonera-quebrada-familia-vicentin-us-96-millones_0_RtYEOUaysm.html",
             "fecha": "2026-12-03T16:47:19.000Z",
             "fuente": "Clarín Rural"
-          },
-          {
-            "titulo": "Nuevo marco regulatorio para los Biocombustibles: el aumento de los cortes suma respaldo, pero sigue la disputa por el mercado del biodiésel",
-            "link": "https://www.clarin.com/rural/nuevo-marco-regulatorio-biocombustibles-aumento-cortes-suma-respaldo-sigue-disputa-mercado-biodiesel_0_610Nkq2887.html",
-            "fecha": "2026-12-03T16:29:25.000Z",
-            "fuente": "Clarín Rural"
-          },
-          {
-            "titulo": "Ruta 5: avanzan obras en un tramo de un corredor clave para el agro",
-            "link": "https://www.lanacion.com.ar/economia/campo/ruta-5-avanzan-obras-en-un-tramo-de-un-corredor-clave-para-el-agro-nid03122026/",
-            "fecha": "2026-12-03T16:10:55.000Z",
-            "fuente": "La Nación Campo"
           }
         ],
         "errores": [
+          "Bichos de Campo: The operation was aborted due to timeout",
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-12-03",
+        "fecha": "2026-12-04",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.625,
-            "usdTonelada": 463.8892125
+            "usdBushel": 12.525,
+            "usdTonelada": 460.2148425
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.645,
-            "usdTonelada": 182.86389549999998
+            "usdBushel": 4.6325,
+            "usdTonelada": 182.37179675000002
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.8925,
-            "usdTonelada": 216.51225225
+            "usdBushel": 5.9075,
+            "usdTonelada": 217.06340774999998
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     },
     "enso": {
       "datos": {
         "oniUltimo": {
-          "temporada": "ASO 2026",
-          "anom": 2.51
+          "temporada": "SON 2026",
+          "anom": 2.73
         },
         "oniSerie": [
-          {
-            "temporada": "SON 2024",
-            "anom": -0.19
-          },
           {
             "temporada": "OND 2024",
             "anom": -0.29
@@ -467,6 +464,10 @@
           {
             "temporada": "ASO 2026",
             "anom": 2.51
+          },
+          {
+            "temporada": "SON 2026",
+            "anom": 2.73
           }
         ],
         "nino34Semanal": [
@@ -922,7 +923,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-03T19:12:29.932Z"
+      "obtenido": "2026-12-04T12:24:15.415Z"
     }
   }
 }
