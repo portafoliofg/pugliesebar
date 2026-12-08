@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "matba": {
       "datos": {
@@ -85,7 +85,7 @@
           ]
         }
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "dolar": {
       "datos": {
@@ -104,17 +104,17 @@
           "mep": {
             "compra": 1612.5,
             "venta": 1662.9,
-            "actualizado": "2026-12-08T00:57:00.000Z"
+            "actualizado": "2026-12-08T21:01:00.000Z"
           },
           "ccl": {
             "compra": 1746.8,
             "venta": 1749.1,
-            "actualizado": "2026-12-08T00:57:00.000Z"
+            "actualizado": "2026-12-08T21:01:00.000Z"
           },
           "blue": {
             "compra": 1640,
             "venta": 1660,
-            "actualizado": "2026-12-08T00:57:00.000Z"
+            "actualizado": "2026-12-08T21:01:00.000Z"
           },
           "tarjeta": {
             "compra": 2073.5,
@@ -122,13 +122,13 @@
             "actualizado": "2026-12-04T18:55:00.000Z"
           },
           "cripto": {
-            "compra": 1732.96,
-            "venta": 1749.64,
-            "actualizado": "2026-12-08T00:57:00.000Z"
+            "compra": 1698.06,
+            "venta": 1742.83,
+            "actualizado": "2026-12-08T21:01:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "clima": {
       "datos": {
@@ -140,69 +140,69 @@
             "dias": [
               {
                 "fecha": "2026-12-08",
-                "min": 19.3,
-                "max": 28.9,
-                "lluviaMm": 7.5,
-                "probLluvia": 78,
-                "codigo": 95,
+                "min": 18.7,
+                "max": 32.2,
+                "lluviaMm": 3.6,
+                "probLluvia": 79,
+                "codigo": 80,
                 "helada": false
               },
               {
                 "fecha": "2026-12-09",
-                "min": 18.5,
-                "max": 27.8,
-                "lluviaMm": 13.7,
+                "min": 18.8,
+                "max": 28.4,
+                "lluviaMm": 16.6,
                 "probLluvia": 95,
                 "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-10",
-                "min": 16.3,
-                "max": 28,
-                "lluviaMm": 2.1,
-                "probLluvia": 30,
-                "codigo": 95,
+                "min": 16.1,
+                "max": 26,
+                "lluviaMm": 0.8,
+                "probLluvia": 20,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-11",
-                "min": 17.2,
-                "max": 27.7,
-                "lluviaMm": 2.7,
-                "probLluvia": 67,
+                "min": 17.3,
+                "max": 26.6,
+                "lluviaMm": 3.6,
+                "probLluvia": 65,
                 "codigo": 55,
                 "helada": false
               },
               {
                 "fecha": "2026-12-12",
-                "min": 16.6,
-                "max": 28.5,
-                "lluviaMm": 4.2,
-                "probLluvia": 64,
-                "codigo": 95,
+                "min": 17.9,
+                "max": 27.9,
+                "lluviaMm": 0.6,
+                "probLluvia": 48,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-13",
-                "min": 17.1,
-                "max": 25.8,
-                "lluviaMm": 4.4,
-                "probLluvia": 75,
-                "codigo": 55,
+                "min": 18,
+                "max": 27.2,
+                "lluviaMm": 5.6,
+                "probLluvia": 74,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-14",
-                "min": 16.2,
-                "max": 26.2,
-                "lluviaMm": 1.6,
-                "probLluvia": 50,
-                "codigo": 51,
+                "min": 14.5,
+                "max": 26,
+                "lluviaMm": 3.4,
+                "probLluvia": 66,
+                "codigo": 53,
                 "helada": false
               }
             ],
-            "lluviaTotal": 36.2,
+            "lluviaTotal": 34.2,
             "hayHelada": false
           },
           {
@@ -211,134 +211,134 @@
             "dias": [
               {
                 "fecha": "2026-12-08",
-                "min": 19.9,
-                "max": 29.7,
-                "lluviaMm": 6.6,
-                "probLluvia": 75,
-                "codigo": 95,
+                "min": 19.3,
+                "max": 31.6,
+                "lluviaMm": 3.3,
+                "probLluvia": 86,
+                "codigo": 80,
                 "helada": false
               },
               {
                 "fecha": "2026-12-09",
-                "min": 19.2,
-                "max": 27.9,
-                "lluviaMm": 24.5,
-                "probLluvia": 95,
-                "codigo": 96,
+                "min": 19.1,
+                "max": 29,
+                "lluviaMm": 14.8,
+                "probLluvia": 97,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-10",
-                "min": 17.1,
-                "max": 29.2,
-                "lluviaMm": 0,
-                "probLluvia": 19,
-                "codigo": 3,
+                "min": 16.8,
+                "max": 26.9,
+                "lluviaMm": 0.4,
+                "probLluvia": 15,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-11",
                 "min": 18.1,
-                "max": 29.2,
-                "lluviaMm": 0.1,
-                "probLluvia": 40,
-                "codigo": 51,
+                "max": 28.5,
+                "lluviaMm": 1.6,
+                "probLluvia": 41,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-12",
-                "min": 18.5,
-                "max": 30.2,
-                "lluviaMm": 4.2,
-                "probLluvia": 41,
-                "codigo": 55,
+                "min": 17.8,
+                "max": 28.8,
+                "lluviaMm": 1.1,
+                "probLluvia": 33,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-13",
-                "min": 17.4,
-                "max": 26.6,
-                "lluviaMm": 7,
-                "probLluvia": 48,
-                "codigo": 55,
+                "min": 18.8,
+                "max": 29.1,
+                "lluviaMm": 0.6,
+                "probLluvia": 57,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-14",
-                "min": 16.2,
-                "max": 26.9,
-                "lluviaMm": 3.2,
-                "probLluvia": 34,
-                "codigo": 53,
+                "min": 16.6,
+                "max": 27.6,
+                "lluviaMm": 0.7,
+                "probLluvia": 55,
+                "codigo": 51,
                 "helada": false
               }
             ],
-            "lluviaTotal": 45.60000000000001,
+            "lluviaTotal": 22.500000000000004,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2026-12-08",
         "titulares": [
           {
-            "titulo": "La oportunidad de los fideicomisos: un camino para impulsar las inversiones que necesita el agro",
-            "link": "https://www.infocampo.com.ar/la-oportunidad-de-los-fideicomisos-un-camino-para-impulsar-las-inversiones-que-necesita-el-agro/",
-            "fecha": "2026-12-08T09:02:08.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Clima hoy en Mendoza, el pronóstico del tiempo para este 8 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-mendoza-el-pronostico-del-tiempo-para-este-8-diciembre-2026/",
-            "fecha": "2026-12-08T09:00:26.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como conseguir la licencia para fabricar Ferrari”",
-            "link": "https://www.lanacion.com.ar/economia/campo/mariano-balbarrey-de-la-cerveza-en-un-cuartito-a-un-acuerdo-inedito-es-como-conseguir-la-licencia-nid08122026/",
-            "fecha": "2026-12-08T06:00:00.000Z",
+            "titulo": "Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celulosa Argentina y reincorporar 200 empleados",
+            "link": "https://www.lanacion.com.ar/economia/negocios/ofrece-us10-millones-un-grupo-inversor-propone-reactivar-una-maderera-de-celulosa-argentina-y-nid08122026/",
+            "fecha": "2026-12-08T22:45:20.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Artesanos, costumbres y mitos de una tradición que nació entre el fuego y el acero",
-            "link": "https://www.lanacion.com.ar/economia/campo/artesanos-costumbres-y-mitos-de-una-tradicion-que-nacio-entre-el-fuego-y-el-acero-nid05122026/",
-            "fecha": "2026-12-08T03:23:16.000Z",
+            "titulo": "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóvenes se animen a trabajar en el agro",
+            "link": "https://www.lanacion.com.ar/economia/campo/las-puertas-si-se-abren-tiene-25-anos-no-heredo-un-campo-y-busca-que-mas-jovenes-se-animen-a-nid08122026/",
+            "fecha": "2026-12-08T22:20:38.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "La justicia federal de Tucumán intervino la UATRE por 180 días, apartó a José Voytenco por sospechas de corrupción, y suspendió las elecciones del próximo 14 de diciembre",
-            "link": "https://bichosdecampo.com/la-justicia-federal-de-tucuman-intervino-la-uatre-por-180-dias-aparto-a-jose-voytenco-por-sospechas-de-corrupcion-y-suspendio-las-elecciones-del-proximo-14-de-diciembre/",
-            "fecha": "2026-12-07T23:49:44.000Z",
+            "titulo": "José Voytenco rechazó la intervención de la justicia penal sobre la UATRE y ratificó que el próximo lunes el gremio realizará normalmente una elección para reelegirlo",
+            "link": "https://bichosdecampo.com/jose-voytenco-rechazo-la-intervencion-de-la-justicia-penal-sobre-la-uatre-y-ratifico-que-el-proximo-lunes-el-gremio-realizara-normalmente-una-eleccion-para-reelegirlo/",
+            "fecha": "2026-12-08T20:09:36.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "¿Querés ser famoso por un día? Abren la convocatoria para el primer lote de soja de la campaña 2026/27",
-            "link": "https://bichosdecampo.com/queres-ser-famoso-por-un-dia-abren-la-convocatoria-para-el-primer-lote-de-soja-de-la-campana-2026-27/",
-            "fecha": "2026-12-07T23:26:50.000Z",
+            "titulo": "En 2025 había 1.427 “sobrevivientes” que seguían produciendo frutas en el Alto Valle de Río Negro y Neuquén: En la última década cayeron 839 de ellos, casi el 40%",
+            "link": "https://bichosdecampo.com/en-2025-habia-1-427-sobrevivientes-que-seguian-produciendo-frutas-en-el-alto-valle-de-rio-negro-y-neuquen-en-la-ultima-decada-cayeron-839-de-ellos-casi-el-40/",
+            "fecha": "2026-12-08T19:28:43.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "El BNA lanza una nueva propuesta para impulsar la inversión en maquinaria agrícola con tasas bonificadas por fabricantes",
-            "link": "https://www.todoagro.com.ar/el-bna-lanza-una-nueva-propuesta-para-impulsar-la-inversion-en-maquinaria-agricola-con-tasas-bonificadas-por-fabricantes/",
-            "fecha": "2026-12-07T14:09:11.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 8 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-8-diciembre-2026/",
+            "fecha": "2026-12-08T18:01:34.000Z",
+            "fuente": "Infocampo"
           },
           {
-            "titulo": "No todas son espigas de oro: el trigo del sur santafesino rindió menos de lo previsto",
-            "link": "https://www.todoagro.com.ar/no-todas-son-espigas-de-oro-el-trigo-del-sur-santafesino-rindio-menos-de-lo-previsto/",
-            "fecha": "2026-12-07T13:57:14.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "Radiografía REM 2026: el desafío del maíz, las fallas de control y el costo real de proteger los cultivos",
+            "link": "https://www.infocampo.com.ar/radiografia-rem-2026-el-desafio-del-maiz-las-fallas-de-control-y-el-costo-real-de-proteger-los-cultivos/",
+            "fecha": "2026-12-08T14:49:01.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Acuerdos comerciales: las exportaciones del agro a la Unión Europea crecieron 23% en valor y alcanzaron los US$ 4.852 millones",
+            "link": "https://www.clarin.com/rural/acuerdos-comerciales-exportaciones-agro-union-europea-crecieron-23-valor-alcanzaron-us-4852-millones_0_U8VXFnK0uH.html",
+            "fecha": "2026-12-08T12:10:58.000Z",
+            "fuente": "Clarín Rural"
+          },
+          {
+            "titulo": "La Justicia le ordenó a un municipio de Buenos Aires rendir cuentas sobre la Tasa Vial y el Fondo Compensador",
+            "link": "https://www.clarin.com/rural/justicia-ordeno-municipio-buenos-aires-rendir-cuentas-tasa-vial-fondo-compensador_0_ZA9apFwpJv.html",
+            "fecha": "2026-12-08T12:02:50.000Z",
+            "fuente": "Clarín Rural"
           }
         ],
         "errores": [
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "cbot": {
       "datos": {
@@ -346,24 +346,24 @@
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.5775,
-            "usdTonelada": 462.14388675
+            "usdBushel": 12.645,
+            "usdTonelada": 464.6240864999999
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.59,
-            "usdTonelada": 180.698661
+            "usdBushel": 4.535,
+            "usdTonelada": 178.5334265
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.845,
-            "usdTonelada": 214.76692649999998
+            "usdBushel": 5.8075,
+            "usdTonelada": 213.38903775
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-08T09:20:03.407Z"
+      "obtenido": "2026-12-08T22:54:57.123Z"
     }
   }
 }
