@@ -2,31 +2,31 @@
   "fuentes": {
     "pizarra": {
       "datos": {
-        "fecha": "2026-12-04",
+        "fecha": "2026-12-09",
         "granos": {
           "soja": {
             "pesos": 575000,
-            "usd": 356.7,
+            "usd": 355.82,
             "sinCotizacion": false
           },
           "maiz": {
-            "pesos": 290000,
-            "usd": 179.9,
+            "pesos": 290880,
+            "usd": 180,
             "sinCotizacion": false
           },
           "girasol": {
-            "pesos": 693160,
-            "usd": 430,
+            "pesos": 646400,
+            "usd": 400,
             "sinCotizacion": false
           },
           "trigo": {
-            "pesos": 322400,
-            "usd": 200,
+            "pesos": 326430,
+            "usd": 202,
             "sinCotizacion": false
           }
         }
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "matba": {
       "datos": {
@@ -85,124 +85,124 @@
           ]
         }
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "dolar": {
       "datos": {
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-10",
         "tipos": {
           "oficial": {
-            "compra": 1600,
-            "venta": 1650,
-            "actualizado": "2026-12-09T18:05:00.000Z"
+            "compra": 1605,
+            "venta": 1655,
+            "actualizado": "2026-12-10T18:05:00.000Z"
           },
           "mayorista": {
-            "compra": 1616,
-            "venta": 1625,
-            "actualizado": "2026-12-09T15:42:00.000Z"
+            "compra": 1619,
+            "venta": 1628,
+            "actualizado": "2026-12-10T15:11:00.000Z"
           },
           "mep": {
-            "compra": 1654.6,
-            "venta": 1674.4,
-            "actualizado": "2026-12-09T21:05:00.000Z"
+            "compra": 1649.7,
+            "venta": 1659.1,
+            "actualizado": "2026-12-10T21:02:00.000Z"
           },
           "ccl": {
-            "compra": 1750.8,
-            "venta": 1755.2,
-            "actualizado": "2026-12-09T21:05:00.000Z"
+            "compra": 1752,
+            "venta": 1756.3,
+            "actualizado": "2026-12-10T21:02:00.000Z"
           },
           "blue": {
-            "compra": 1655,
-            "venta": 1675,
-            "actualizado": "2026-12-09T21:05:00.000Z"
+            "compra": 1650,
+            "venta": 1670,
+            "actualizado": "2026-12-10T21:02:00.000Z"
           },
           "tarjeta": {
-            "compra": 2080,
-            "venta": 2145,
-            "actualizado": "2026-12-09T18:05:00.000Z"
+            "compra": 2086.5,
+            "venta": 2151.5,
+            "actualizado": "2026-12-10T18:05:00.000Z"
           },
           "cripto": {
-            "compra": 1743.79,
-            "venta": 1748.06,
-            "actualizado": "2026-12-09T21:05:00.000Z"
+            "compra": 1745.52,
+            "venta": 1749.64,
+            "actualizado": "2026-12-10T21:02:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-10",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-09",
-                "min": 17.5,
-                "max": 25.7,
-                "lluviaMm": 16.4,
-                "probLluvia": 100,
-                "codigo": 95,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-10",
-                "min": 15.8,
-                "max": 26.9,
-                "lluviaMm": 2.8,
-                "probLluvia": 65,
+                "min": 16.1,
+                "max": 28.4,
+                "lluviaMm": 1,
+                "probLluvia": 38,
                 "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-11",
-                "min": 16.8,
-                "max": 26.2,
-                "lluviaMm": 6.9,
-                "probLluvia": 63,
-                "codigo": 80,
+                "min": 17,
+                "max": 27.6,
+                "lluviaMm": 5.5,
+                "probLluvia": 67,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-12",
-                "min": 16.8,
-                "max": 27.2,
-                "lluviaMm": 0.3,
-                "probLluvia": 37,
+                "min": 16.6,
+                "max": 26.2,
+                "lluviaMm": 0.7,
+                "probLluvia": 28,
                 "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-13",
-                "min": 18.5,
-                "max": 24.7,
-                "lluviaMm": 2.2,
-                "probLluvia": 69,
-                "codigo": 51,
+                "min": 18.8,
+                "max": 23.8,
+                "lluviaMm": 15.1,
+                "probLluvia": 68,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-14",
-                "min": 17.3,
-                "max": 26,
-                "lluviaMm": 1.7,
-                "probLluvia": 66,
-                "codigo": 53,
+                "min": 17.2,
+                "max": 25.7,
+                "lluviaMm": 0.7,
+                "probLluvia": 71,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-15",
-                "min": 12.7,
-                "max": 28.6,
+                "min": 13,
+                "max": 27.7,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
                 "helada": false
+              },
+              {
+                "fecha": "2026-12-16",
+                "min": 17.6,
+                "max": 29,
+                "lluviaMm": 0,
+                "probLluvia": 4,
+                "codigo": 3,
+                "helada": false
               }
             ],
-            "lluviaTotal": 30.3,
+            "lluviaTotal": 23,
             "hayHelada": false
           },
           {
@@ -210,137 +210,139 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-09",
-                "min": 18,
-                "max": 25.9,
-                "lluviaMm": 28.1,
-                "probLluvia": 100,
-                "codigo": 95,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-10",
-                "min": 15.8,
-                "max": 28.5,
-                "lluviaMm": 0,
-                "probLluvia": 26,
-                "codigo": 3,
+                "min": 16,
+                "max": 29.8,
+                "lluviaMm": 0.2,
+                "probLluvia": 25,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-11",
-                "min": 18.6,
-                "max": 28.4,
-                "lluviaMm": 1.7,
-                "probLluvia": 29,
-                "codigo": 53,
+                "min": 18.1,
+                "max": 28.7,
+                "lluviaMm": 4.8,
+                "probLluvia": 53,
+                "codigo": 80,
                 "helada": false
               },
               {
                 "fecha": "2026-12-12",
-                "min": 19.6,
-                "max": 28.1,
-                "lluviaMm": 1.7,
-                "probLluvia": 42,
-                "codigo": 53,
+                "min": 19.8,
+                "max": 27.6,
+                "lluviaMm": 1.4,
+                "probLluvia": 43,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-13",
-                "min": 19.4,
-                "max": 26.5,
-                "lluviaMm": 2.9,
-                "probLluvia": 44,
-                "codigo": 53,
+                "min": 19.1,
+                "max": 23.7,
+                "lluviaMm": 34.1,
+                "probLluvia": 69,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-14",
-                "min": 17.9,
-                "max": 26.8,
-                "lluviaMm": 1,
-                "probLluvia": 54,
+                "min": 17.8,
+                "max": 26.2,
+                "lluviaMm": 0.3,
+                "probLluvia": 43,
                 "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-15",
-                "min": 14.6,
-                "max": 29.3,
+                "min": 13.9,
+                "max": 27.8,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
                 "helada": false
+              },
+              {
+                "fecha": "2026-12-16",
+                "min": 17.6,
+                "max": 29.3,
+                "lluviaMm": 0,
+                "probLluvia": 3,
+                "codigo": 3,
+                "helada": false
               }
             ],
-            "lluviaTotal": 35.4,
+            "lluviaTotal": 40.8,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-10",
         "titulares": [
           {
-            "titulo": "Compradores de campos buscan fuera de la zona núcleo: las zonas que ganan interés y cuánto vale la hectárea",
-            "link": "https://news.agrofy.com.ar/noticia/217163/compradores-campos-buscan-fuera-zona-nucleo-zonas-ganan-interes-cuanto-vale-hectarea",
-            "fecha": "2026-12-10T01:59:00.000Z",
-            "fuente": "Agrofy News"
-          },
-          {
-            "titulo": "El boleto de US$600.000 por tres campos que abrió una investigación contra un productor agropecuario en Santa Fe",
-            "link": "https://news.agrofy.com.ar/noticia/217119/boleto-us600000-tres-campos-abrio-investigacion-productor-agropecuario-santa-fe",
-            "fecha": "2026-12-10T01:49:00.000Z",
-            "fuente": "Agrofy News"
-          },
-          {
-            "titulo": "La estrategia del tero: La Secretaría de Agricultura festeja que se exportó más vino, escondiendo que lo que se va afuera es lo que están dejando de tomar los argentinos",
-            "link": "https://bichosdecampo.com/la-estrategia-del-tero-la-secretaria-de-agricultura-festeja-que-se-exporto-mas-vino-escondiendo-que-lo-que-se-va-afuera-es-lo-que-estan-dejando-de-tomar-los-argentinos/",
-            "fecha": "2026-12-10T01:42:29.000Z",
+            "titulo": "El informe del USDA vino (¡otra vez!) con noticias bajistas para el maíz",
+            "link": "https://bichosdecampo.com/el-informe-del-usda-vino-otra-vez-con-noticias-bajistas-para-el-maiz/",
+            "fecha": "2026-12-10T21:23:56.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Bajo presión: el trigo cayó a un mínimo de casi diez meses y sugieren una estrategia para esperar a vender la cosecha",
-            "link": "https://www.lanacion.com.ar/economia/campo/bajo-presion-el-trigo-cayo-a-un-minimo-de-casi-diez-meses-y-sugieren-una-estrategia-para-esperar-a-nid09122026/",
-            "fecha": "2026-12-09T23:21:41.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "El estado de Missouri inicia una demanda contra grandes corporaciones de fertilizantes al considerar que manipularon los precios para obtener “beneficios extraordinarios”",
-            "link": "https://bichosdecampo.com/el-estado-de-missouri-inicia-una-demanda-contra-grandes-corporaciones-de-fertilizantes-al-considerar-que-manipularon-los-precios-para-obtener-beneficios-extraordinarios/",
-            "fecha": "2026-12-09T22:52:28.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "El desafío argentino ante el “nuevo” Mercosur: cómo abrir mercados sin perder el acceso preferencial a Brasil",
-            "link": "https://www.infocampo.com.ar/el-desafio-argentino-ante-el-nuevo-mercosur-como-abrir-mercados-sin-perder-el-acceso-preferencial-a-brasil/",
-            "fecha": "2026-12-09T22:46:33.000Z",
+            "titulo": "Se acerca el plazo para la norma antideforestación y parte del ruralismo volvió a la carga contra el VISEC",
+            "link": "https://www.infocampo.com.ar/se-acerca-el-plazo-para-la-norma-antideforestacion-y-parte-del-ruralismo-volvio-a-la-carga-contra-el-visec/",
+            "fecha": "2026-12-10T21:01:51.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "“Hallazgo central”: pata de gallina le pelea el primer puesto al sorgo de Alepo en un ranking de malezas y hay inquietud entre los expertos",
-            "link": "https://www.lanacion.com.ar/economia/campo/hallazgo-central-pata-de-gallina-le-pelea-el-primer-puesto-al-sorgo-de-alepo-en-un-ranking-de-nid09122026/",
-            "fecha": "2026-12-09T22:31:13.000Z",
+            "titulo": "Se consolida la retención de vientres: en un año, la faena de hembras cayó del 48,3% al 42,9%",
+            "link": "https://www.infocampo.com.ar/se-consolida-la-retencion-de-vientres-en-un-ano-la-faena-de-hembras-cayo-del-483-al-429/",
+            "fecha": "2026-12-10T20:40:27.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Más livianos, resistentes y respirables: cómo son los modernos trajes de protección para los aplicadores",
+            "link": "https://www.lanacion.com.ar/economia/campo/mas-livianos-resistentes-y-respirables-como-son-los-modernos-trajes-de-proteccion-para-los-nid10122026/",
+            "fecha": "2026-12-10T20:07:12.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Calor extremo en el norte y lluvias desparejas: el pronóstico para el campo en los próximos siete días",
-            "link": "https://www.clarin.com/rural/calor-extremo-norte-lluvias-desparejas-pronostico-campo-proximos-dias_0_In3hjgY1wc.html",
-            "fecha": "2026-12-09T21:08:30.000Z",
+            "titulo": "Vacunos: jueves de remates especiales en el Mercado Agroganadero de Cañuelas",
+            "link": "https://www.lanacion.com.ar/economia/campo/vacunos-jueves-de-remates-especiales-en-el-mercado-agroganadero-de-canuelas-nid10122026/",
+            "fecha": "2026-12-10T19:54:12.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Palomas, cotorras y chicharritas: Crece la preocupación en Chaco ante el avance de plagas que recortan producción",
+            "link": "https://bichosdecampo.com/palomas-cotorras-y-chicharritas-crece-la-preocupacion-en-chaco-ante-el-avance-de-plagas-que-recortan-produccion/",
+            "fecha": "2026-12-10T19:39:50.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Se podrán elegir bovinos con mayor resistencia genética a garrapatas",
+            "link": "https://www.todoagro.com.ar/se-podran-elegir-bovinos-con-mayor-resistencia-genetica-a-garrapatas/",
+            "fecha": "2026-12-10T19:38:54.000Z",
+            "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "Del surco al surtidor, la cuenta cambió",
+            "link": "https://www.clarin.com/rural/surco-surtidor-cuenta-cambio_0_hoJdEWZ9Vn.html",
+            "fecha": "2026-12-10T18:57:36.000Z",
             "fuente": "Clarín Rural"
           }
         ],
-        "errores": []
+        "errores": [
+          "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
+        ]
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-12-09",
+        "fecha": "2026-12-10",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
@@ -349,19 +351,19 @@
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.5525,
-            "usdTonelada": 179.22236475
+            "usdBushel": 4.4575,
+            "usdTonelada": 175.48241424999998
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.7,
-            "usdTonelada": 209.43909
+            "usdBushel": 5.6625,
+            "usdTonelada": 208.06120124999998
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     },
     "enso": {
       "datos": {
@@ -534,8 +536,8 @@
         "anomActual": 3.5,
         "alerta": "El Niño Advisory",
         "estadoTexto": "El Niño en curso",
-        "sinopsis": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
-        "probabilidad": 79,
+        "sinopsis": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+        "probabilidad": 81,
         "campanas": {
           "1950": {
             "oni": -0.66,
@@ -920,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-10T02:05:26.896Z"
+      "obtenido": "2026-12-10T21:45:24.321Z"
     }
   }
 }
