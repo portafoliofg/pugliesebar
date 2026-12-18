@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "matba": {
       "datos": {
@@ -85,7 +85,7 @@
           ]
         }
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "dolar": {
       "datos": {
@@ -94,41 +94,41 @@
           "oficial": {
             "compra": 1600,
             "venta": 1650,
-            "actualizado": "2026-12-18T14:05:00.000Z"
+            "actualizado": "2026-12-18T18:05:00.000Z"
           },
           "mayorista": {
-            "compra": 1614,
-            "venta": 1623,
-            "actualizado": "2026-12-18T13:47:00.000Z"
+            "compra": 1616,
+            "venta": 1625,
+            "actualizado": "2026-12-18T15:31:00.000Z"
           },
           "mep": {
-            "compra": 1653.9,
-            "venta": 1656.4,
-            "actualizado": "2026-12-18T17:03:00.000Z"
+            "compra": 1655.5,
+            "venta": 1661.3,
+            "actualizado": "2026-12-18T21:03:00.000Z"
           },
           "ccl": {
-            "compra": 1746.8,
-            "venta": 1747.3,
-            "actualizado": "2026-12-18T17:03:00.000Z"
+            "compra": 1746.3,
+            "venta": 1748.2,
+            "actualizado": "2026-12-18T21:03:00.000Z"
           },
           "blue": {
             "compra": 1670,
             "venta": 1690,
-            "actualizado": "2026-12-18T17:03:00.000Z"
+            "actualizado": "2026-12-18T21:03:00.000Z"
           },
           "tarjeta": {
             "compra": 2080,
             "venta": 2145,
-            "actualizado": "2026-12-18T14:05:00.000Z"
+            "actualizado": "2026-12-18T18:05:00.000Z"
           },
           "cripto": {
-            "compra": 1741.57,
-            "venta": 1745.98,
-            "actualizado": "2026-12-18T17:03:00.000Z"
+            "compra": 1740.22,
+            "venta": 1744.48,
+            "actualizado": "2026-12-18T21:03:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "clima": {
       "datos": {
@@ -141,68 +141,68 @@
               {
                 "fecha": "2026-12-18",
                 "min": 19.6,
-                "max": 26.6,
-                "lluviaMm": 7.7,
+                "max": 25.8,
+                "lluviaMm": 8.1,
                 "probLluvia": 100,
                 "codigo": 80,
                 "helada": false
               },
               {
                 "fecha": "2026-12-19",
-                "min": 19.6,
-                "max": 28.4,
-                "lluviaMm": 6.1,
+                "min": 18.2,
+                "max": 28.9,
+                "lluviaMm": 4.8,
                 "probLluvia": 51,
                 "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-20",
-                "min": 19.6,
-                "max": 30,
-                "lluviaMm": 9.7,
+                "min": 19.1,
+                "max": 30.5,
+                "lluviaMm": 3.1,
                 "probLluvia": 31,
-                "codigo": 96,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-21",
-                "min": 21.9,
-                "max": 32.4,
-                "lluviaMm": 2.2,
+                "min": 22.3,
+                "max": 36.7,
+                "lluviaMm": 0.2,
                 "probLluvia": 55,
-                "codigo": 95,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-22",
-                "min": 22.1,
-                "max": 29.2,
-                "lluviaMm": 2.2,
+                "min": 21.9,
+                "max": 30.6,
+                "lluviaMm": 2.9,
                 "probLluvia": 71,
-                "codigo": 95,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-23",
-                "min": 21.3,
-                "max": 30.5,
-                "lluviaMm": 12,
+                "min": 20.8,
+                "max": 29.6,
+                "lluviaMm": 4.9,
                 "probLluvia": 80,
-                "codigo": 96,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-24",
-                "min": 19.6,
-                "max": 28,
-                "lluviaMm": 14.9,
+                "min": 21.1,
+                "max": 24.7,
+                "lluviaMm": 30.2,
                 "probLluvia": 63,
                 "codigo": 96,
                 "helada": false
               }
             ],
-            "lluviaTotal": 54.8,
+            "lluviaTotal": 54.2,
             "hayHelada": false
           },
           {
@@ -212,133 +212,133 @@
               {
                 "fecha": "2026-12-18",
                 "min": 20.2,
-                "max": 26.1,
-                "lluviaMm": 27.8,
+                "max": 26.8,
+                "lluviaMm": 23.2,
                 "probLluvia": 100,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-19",
-                "min": 20.5,
-                "max": 29.4,
-                "lluviaMm": 3.1,
+                "min": 19.6,
+                "max": 29.7,
+                "lluviaMm": 1.6,
                 "probLluvia": 24,
-                "codigo": 80,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-20",
                 "min": 19.9,
-                "max": 31.2,
-                "lluviaMm": 1,
+                "max": 31.8,
+                "lluviaMm": 4,
                 "probLluvia": 20,
-                "codigo": 51,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-21",
-                "min": 22.4,
-                "max": 32.7,
-                "lluviaMm": 7,
+                "min": 21.7,
+                "max": 35.6,
+                "lluviaMm": 6.9,
                 "probLluvia": 65,
-                "codigo": 95,
+                "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-22",
                 "min": 22.4,
                 "max": 29.4,
-                "lluviaMm": 2.5,
+                "lluviaMm": 1,
                 "probLluvia": 70,
-                "codigo": 95,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-23",
-                "min": 22.2,
-                "max": 31.5,
-                "lluviaMm": 10.4,
+                "min": 22.3,
+                "max": 29.6,
+                "lluviaMm": 6.7,
                 "probLluvia": 80,
-                "codigo": 96,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-24",
-                "min": 20.9,
-                "max": 29.3,
-                "lluviaMm": 17.1,
+                "min": 21.3,
+                "max": 26.4,
+                "lluviaMm": 16,
                 "probLluvia": 63,
-                "codigo": 96,
+                "codigo": 95,
                 "helada": false
               }
             ],
-            "lluviaTotal": 68.9,
+            "lluviaTotal": 59.400000000000006,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2026-12-18",
         "titulares": [
           {
-            "titulo": "Tiene 100 millones de consumidores: Vietnam habilitó más frigoríficos argentinos para la exportación de carne vacuna y aviar",
-            "link": "https://www.lanacion.com.ar/economia/campo/tiene-100-millones-de-consumidores-vietnam-habilito-mas-frigorificos-argentinos-para-la-exportacion-nid18122026/",
-            "fecha": "2026-12-18T17:18:55.000Z",
+            "titulo": "La hacienda sigue escasa, pero pierde fuerza la suba: qué señales encienden alertas para el mercado ganadero en 2027",
+            "link": "https://www.todoagro.com.ar/la-hacienda-sigue-escasa-pero-pierde-fuerza-la-suba-que-senales-encienden-alertas-para-el-mercado-ganadero-en-2027/",
+            "fecha": "2026-12-18T21:22:29.000Z",
+            "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "Tenía 62 años: murió el ingeniero agrónomo que dedicó más de 30 años a la formación de profesionales del campo",
+            "link": "https://www.lanacion.com.ar/economia/campo/murio-un-ingeniero-agronomo-que-dedico-mas-de-30-anos-a-la-formacion-de-profesionales-del-campo-nid17122026/",
+            "fecha": "2026-12-18T21:07:58.000Z",
             "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Alerta por malezas: Argentina reportó un caso de resistencia que no tiene antecedentes a nivel mundial",
+            "link": "https://www.infocampo.com.ar/alerta-por-malezas-argentina-reporto-un-caso-de-resistencia-que-no-tiene-antecedentes-a-nivel-mundial/",
+            "fecha": "2026-12-18T20:51:32.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Más problemas para Bioceres y Rizobacter: La justicia realizó operativos en sus oficinas en Rosario y Pergamino debido a una causa por presunto lavado de activos",
+            "link": "https://bichosdecampo.com/mas-problemas-para-bioceres-y-rizobacter-allanaron-sus-oficinas-en-rosario-y-pergamino-debido-a-una-causa-judicial-por-presunto-lavado-de-activos/",
+            "fecha": "2026-12-18T20:47:55.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Postergan cargas: exportadores de legumbres advierten sobre dificultades para conseguir contenedores",
+            "link": "https://www.lanacion.com.ar/economia/campo/postergan-cargas-exportadores-de-legumbres-advierten-sobre-dificultades-para-conseguir-contenedores-nid18122026/",
+            "fecha": "2026-12-18T20:24:10.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Consumo de carne vacuna: 44,4 kilos por habitante, el nivel más bajo",
+            "link": "https://www.todoagro.com.ar/consumo-de-carne-vacuna-444-kilos-por-habitante-el-nivel-mas-bajo/",
+            "fecha": "2026-12-18T19:50:42.000Z",
+            "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "Orgullo patagónico: Cuatro estudiantes argentinos llevarán su pasión por las ovejas a una competencia internacional en París",
+            "link": "https://bichosdecampo.com/orgullo-patagonico-cuatro-estudiantes-argentinos-llevaran-su-pasion-por-las-ovejas-a-una-competencia-internacional-en-paris/",
+            "fecha": "2026-12-18T19:41:22.000Z",
+            "fuente": "Bichos de Campo"
           },
           {
             "titulo": "Dólar BLUE HOY: a cuánto cotiza el 18 diciembre 2026",
             "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-18-diciembre-2026/",
-            "fecha": "2026-12-18T17:15:39.000Z",
+            "fecha": "2026-12-18T18:01:18.000Z",
             "fuente": "Infocampo"
-          },
-          {
-            "titulo": "“No resulta entendible”: una entidad del campo reclama su participación en el INTA",
-            "link": "https://www.infocampo.com.ar/no-resulta-entendible-una-entidad-del-campo-reclama-su-participacion-en-el-inta/",
-            "fecha": "2026-12-18T17:08:20.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Tras ocho años sin una renovación integral, Estados Unidos quedó a un paso de aprobar su nueva ley agrícola: ¿Qué cambios contempla la Farm Bill 2026?",
-            "link": "https://bichosdecampo.com/tras-ocho-anos-sin-una-renovacion-integral-estados-unidos-quedo-a-un-paso-de-aprobar-su-nueva-ley-agricola-que-cambios-contempla-la-farm-bill-2026/",
-            "fecha": "2026-12-18T16:48:34.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Más de un año de espera: una entidad del campo reclamó al Gobierno que complete el Consejo Directivo del INTA",
-            "link": "https://www.lanacion.com.ar/economia/campo/mas-de-un-ano-de-espera-una-entidad-del-campo-reclamo-al-gobierno-que-complete-el-consejo-directivo-nid18122026/",
-            "fecha": "2026-12-18T16:45:19.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "Bastó un asado y una taza de café cosechado en su jardín: El gesto casual que convirtió a Oscar Velasco en uno de los impulsores de un nuevo sueño cafetero en Tucumán",
-            "link": "https://bichosdecampo.com/basto-un-asado-y-una-taza-de-cafe-cosechado-en-su-jardin-el-gesto-casual-que-convirtio-a-oscar-velasco-en-uno-de-los-impulsores-de-un-nuevo-sueno-cafetero-en-tucuman/",
-            "fecha": "2026-12-18T16:24:41.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Propietario Productor: inscripciones abiertas hasta el 23 de diciembre",
-            "link": "https://www.todoagro.com.ar/propietario-productor-inscripciones-abiertas-hasta-el-23-de-diciembre/",
-            "fecha": "2026-12-18T16:13:40.000Z",
-            "fuente": "TodoAgro"
-          },
-          {
-            "titulo": "Crece la presencia de una temible plaga del maíz, aunque todavía su población se ubica por debajo de los niveles del año pasado",
-            "link": "https://www.clarin.com/rural/crece-presencia-temible-plaga-maiz-todavia-poblacion-ubica-debajo-niveles-ano-pasado_0_FjTxe8Rpkp.html",
-            "fecha": "2026-12-18T14:17:23.000Z",
-            "fuente": "Clarín Rural"
           }
         ],
         "errores": [
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "cbot": {
       "datos": {
@@ -346,24 +346,24 @@
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.63,
-            "usdTonelada": 464.072931
+            "usdBushel": 12.6975,
+            "usdTonelada": 466.55313075
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.3875,
-            "usdTonelada": 172.72666125
+            "usdBushel": 4.42,
+            "usdTonelada": 174.006118
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.4925,
-            "usdTonelada": 201.81477224999998
+            "usdBushel": 5.5175,
+            "usdTonelada": 202.73336475
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-18T17:21:52.421Z"
+      "obtenido": "2026-12-18T21:29:07.379Z"
     }
   }
 }
