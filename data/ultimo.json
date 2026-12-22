@@ -2,31 +2,31 @@
   "fuentes": {
     "pizarra": {
       "datos": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-21",
         "granos": {
           "soja": {
-            "pesos": 570000,
-            "usd": 352.94,
+            "pesos": 580000,
+            "usd": 358.25,
             "sinCotizacion": false
           },
           "maiz": {
-            "pesos": 290700,
-            "usd": 180,
+            "pesos": 293000,
+            "usd": 180.98,
             "sinCotizacion": false
           },
           "girasol": {
-            "pesos": 613700,
+            "pesos": 607125,
             "usd": null,
             "sinCotizacion": false
           },
           "trigo": {
-            "pesos": 323000,
-            "usd": 200,
+            "pesos": 328650,
+            "usd": 203,
             "sinCotizacion": false
           }
         }
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "matba": {
       "datos": {
@@ -85,16 +85,16 @@
           ]
         }
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "dolar": {
       "datos": {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-22",
         "tipos": {
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-21T18:05:00.000Z"
+            "actualizado": "2026-12-22T10:05:00.000Z"
           },
           "mayorista": {
             "compra": 1619,
@@ -104,105 +104,105 @@
           "mep": {
             "compra": 1657.3,
             "venta": 1672.6,
-            "actualizado": "2026-12-21T21:05:00.000Z"
+            "actualizado": "2026-12-22T13:03:00.000Z"
           },
           "ccl": {
             "compra": 1757.6,
             "venta": 1762.4,
-            "actualizado": "2026-12-21T21:05:00.000Z"
+            "actualizado": "2026-12-22T13:03:00.000Z"
           },
           "blue": {
             "compra": 1685,
             "venta": 1705,
-            "actualizado": "2026-12-21T21:05:00.000Z"
+            "actualizado": "2026-12-22T13:03:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-21T18:05:00.000Z"
+            "actualizado": "2026-12-22T10:05:00.000Z"
           },
           "cripto": {
-            "compra": 1750.29,
-            "venta": 1754.29,
-            "actualizado": "2026-12-21T21:05:00.000Z"
+            "compra": 1751.94,
+            "venta": 1755.9,
+            "actualizado": "2026-12-22T13:03:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-22",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-21",
-                "min": 22.2,
-                "max": 37.3,
-                "lluviaMm": 0.6,
-                "probLluvia": 63,
-                "codigo": 95,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-22",
-                "min": 22.5,
-                "max": 30.7,
-                "lluviaMm": 2.4,
-                "probLluvia": 73,
+                "min": 22.8,
+                "max": 34.1,
+                "lluviaMm": 1.2,
+                "probLluvia": 98,
                 "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-23",
-                "min": 21.5,
-                "max": 29.4,
-                "lluviaMm": 11.3,
-                "probLluvia": 71,
-                "codigo": 95,
+                "min": 20.8,
+                "max": 28.8,
+                "lluviaMm": 12.8,
+                "probLluvia": 69,
+                "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-24",
-                "min": 22.4,
-                "max": 28.6,
-                "lluviaMm": 6.6,
-                "probLluvia": 86,
-                "codigo": 80,
+                "min": 22.6,
+                "max": 29.3,
+                "lluviaMm": 9,
+                "probLluvia": 90,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-25",
-                "min": 21.1,
-                "max": 30.6,
-                "lluviaMm": 2.7,
-                "probLluvia": 59,
-                "codigo": 80,
+                "min": 21.7,
+                "max": 31,
+                "lluviaMm": 4.8,
+                "probLluvia": 63,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 18.8,
-                "max": 27.7,
-                "lluviaMm": 0,
-                "probLluvia": 39,
-                "codigo": 0,
+                "min": 18.1,
+                "max": 26.6,
+                "lluviaMm": 0.4,
+                "probLluvia": 49,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 16.8,
-                "max": 28.8,
+                "min": 16.3,
+                "max": 26.1,
                 "lluviaMm": 0,
-                "probLluvia": 10,
+                "probLluvia": 4,
                 "codigo": 1,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-28",
+                "min": 16.4,
+                "max": 28,
+                "lluviaMm": 0,
+                "probLluvia": 2,
+                "codigo": 0,
                 "helada": false
               }
             ],
-            "lluviaTotal": 23.599999999999998,
+            "lluviaTotal": 28.2,
             "hayHelada": false
           },
           {
@@ -210,158 +210,160 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-21",
-                "min": 22.9,
-                "max": 35.9,
-                "lluviaMm": 1.1,
-                "probLluvia": 72,
-                "codigo": 53,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-22",
-                "min": 22,
-                "max": 30.4,
-                "lluviaMm": 3,
-                "probLluvia": 93,
-                "codigo": 55,
+                "min": 22.2,
+                "max": 31.8,
+                "lluviaMm": 1.8,
+                "probLluvia": 100,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-23",
-                "min": 21.9,
-                "max": 30,
-                "lluviaMm": 11.8,
-                "probLluvia": 57,
+                "min": 22.7,
+                "max": 29.9,
+                "lluviaMm": 20.1,
+                "probLluvia": 73,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-24",
-                "min": 22.7,
-                "max": 29,
-                "lluviaMm": 5.4,
-                "probLluvia": 84,
-                "codigo": 95,
+                "min": 22.1,
+                "max": 30.1,
+                "lluviaMm": 6.5,
+                "probLluvia": 95,
+                "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-25",
-                "min": 21.3,
+                "min": 22.4,
                 "max": 31.6,
-                "lluviaMm": 1.2,
-                "probLluvia": 53,
-                "codigo": 51,
+                "lluviaMm": 4,
+                "probLluvia": 47,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 18.6,
-                "max": 28.1,
-                "lluviaMm": 0,
-                "probLluvia": 16,
-                "codigo": 0,
+                "min": 18.4,
+                "max": 26.9,
+                "lluviaMm": 0.9,
+                "probLluvia": 27,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 17.1,
-                "max": 28.6,
+                "min": 15.2,
+                "max": 26.3,
                 "lluviaMm": 0,
-                "probLluvia": 10,
-                "codigo": 0,
+                "probLluvia": 4,
+                "codigo": 3,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-28",
+                "min": 16.3,
+                "max": 28.3,
+                "lluviaMm": 0,
+                "probLluvia": 4,
+                "codigo": 2,
                 "helada": false
               }
             ],
-            "lluviaTotal": 22.5,
+            "lluviaTotal": 33.300000000000004,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-22",
         "titulares": [
           {
-            "titulo": "El Niño: una inusual tormenta con fuertes lluvias y granizo golpeó a la principal zona agrícola del país",
-            "link": "https://www.lanacion.com.ar/economia/campo/freno-en-la-campana-una-inusual-tormenta-con-fuertes-lluvias-y-granizo-golpea-a-la-principal-zona-nid21122026/",
-            "fecha": "2026-12-21T23:50:17.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "Glifosato: la Justicia europea rechazó una demanda contra el glifosato y se mantiene su aprobación hasta 2033",
-            "link": "https://www.lanacion.com.ar/economia/campo/glifosato-la-justicia-europea-rechazo-una-demanda-contra-el-glifosato-y-se-mantiene-su-aprobacion-nid21122026/",
-            "fecha": "2026-12-21T23:48:56.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "DJVE: La semana comenzó con registraciones de embarques agroindustriales por un volumen de 3,20 millones de toneladas",
-            "link": "https://bichosdecampo.com/djve-la-semana-comenzo-con-registraciones-de-embarques-agroindustriales-por-un-volumen-de-320-millones-de-toneladas/",
-            "fecha": "2026-12-21T23:07:16.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Al final, las Fundaciones funcionaban: Las rurales del sudeste bonaerense aseguran que el 96% de los productores eligió seguir vacunando como antes",
-            "link": "https://bichosdecampo.com/al-final-las-fundaciones-funcionaban-las-rurales-del-sudeste-bonaerense-aseguran-que-el-96-de-los-productores-eligio-seguir-vacunando-como-antes/",
-            "fecha": "2026-12-21T23:04:29.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Con tractores \"disfrazados\": cómo es la Navidad del Agro que un pueblo de Santa Fe celebra cada año",
-            "link": "https://news.agrofy.com.ar/noticia/217251/tractores-disfrazados-es-navidad-agro-pueblo-santa-fe-celebra-cada-ano",
-            "fecha": "2026-12-21T21:40:00.000Z",
-            "fuente": "Agrofy News"
-          },
-          {
-            "titulo": "Crecen el Paraná y el Paraguay: hay puertos sobre el nivel de evacuación y cuatro pasos fronterizos cerrados",
-            "link": "https://news.agrofy.com.ar/noticia/217255/crecen-parana-paraguay-hay-puertos-nivel-evacuacion-cuatro-pasos-fronterizos-cerrados",
-            "fecha": "2026-12-21T21:09:00.000Z",
-            "fuente": "Agrofy News"
-          },
-          {
-            "titulo": "Enojo agroexportador: aceiteros adhirieron al paro de la CGT tras haber acordado un bono extraordinario",
-            "link": "https://www.infocampo.com.ar/enojo-agroexportador-aceiteros-adhirieron-al-paro-de-la-cgt-tras-haber-acordado-un-bono-extraordinario/",
-            "fecha": "2026-12-21T20:43:44.000Z",
+            "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 22 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-22-diciembre-2026/",
+            "fecha": "2026-12-22T13:10:10.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "Mucha agua, buenas expectativas y una carrera contra el reloj: así llega el trigo a la cosecha en el sudeste bonaerense",
-            "link": "https://www.todoagro.com.ar/mucha-agua-buenas-expectativas-y-una-carrera-contra-el-reloj-asi-llega-el-trigo-a-la-cosecha-en-el-sudeste-bonaerense/",
-            "fecha": "2026-12-21T20:28:01.000Z",
+            "titulo": "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para transformar una provincia",
+            "link": "https://www.lanacion.com.ar/economia/campo/tras-comprar-328400-hectareas-el-empresario-martin-varsavsky-revelo-cinco-consejos-para-transformar-nid22122026/",
+            "fecha": "2026-12-22T12:59:42.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Costos ganaderos: cómo transformar los datos productivos en mejores decisiones de negocio",
+            "link": "https://www.todoagro.com.ar/costos-ganaderos-como-transformar-los-datos-productivos-en-mejores-decisiones-de-negocio/",
+            "fecha": "2026-12-22T12:52:55.000Z",
             "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "El Súper Niño agita el peor recuerdo del NEA: El río Paraguay amenaza con superar el récord de la gran inundación de 1983",
+            "link": "https://bichosdecampo.com/el-super-nino-agita-el-peor-recuerdo-del-nea-el-rio-paraguay-amenaza-con-superar-el-record-de-la-gran-inundacion-de-1983/",
+            "fecha": "2026-12-22T12:50:43.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Hortalizas dieron el salto: precios casi se duplicaron y mejoró la participación del productor",
+            "link": "https://www.todoagro.com.ar/hortalizas-dieron-el-salto-precios-casi-se-duplicaron-y-mejoro-la-participacion-del-productor/",
+            "fecha": "2026-12-22T12:37:47.000Z",
+            "fuente": "TodoAgro"
+          },
+          {
+            "titulo": "Una planta de la época de los dinosaurios: qué es la cola de caballo y cómo aprovecharla",
+            "link": "https://www.infocampo.com.ar/cola-de-caballo-que-es-usos-control/",
+            "fecha": "2026-12-22T12:34:44.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Redefinen algunas funciones de la Secretaría de Agricultura y -parece mentira- ahora deberá ocuparse también de la “actividad caprina y ovina”",
+            "link": "https://bichosdecampo.com/redefinen-algunas-funciones-de-la-secretaria-de-agricultura-y-parece-mentira-ahora-debera-ocuparse-tambien-de-la-actividad-caprina-y-ovina/",
+            "fecha": "2026-12-22T12:29:39.000Z",
+            "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Glifosato: la Justicia europea rechazó una demanda y se mantiene su aprobación hasta 2033",
+            "link": "https://www.lanacion.com.ar/economia/campo/glifosato-la-justicia-europea-rechazo-una-demanda-contra-el-glifosato-y-se-mantiene-su-aprobacion-nid21122026/",
+            "fecha": "2026-12-22T00:00:01.000Z",
+            "fuente": "La Nación Campo"
           }
         ],
-        "errores": []
+        "errores": [
+          "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
+        ]
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-22",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.9275,
-            "usdTonelada": 475.00418175
+            "usdBushel": 12.8925,
+            "usdTonelada": 473.71815224999995
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.4825,
-            "usdTonelada": 176.46661175
+            "usdBushel": 4.46,
+            "usdTonelada": 175.58083399999998
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.5725,
-            "usdTonelada": 204.75426824999997
+            "usdBushel": 5.5775,
+            "usdTonelada": 204.93798674999996
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     },
     "enso": {
       "datos": {
@@ -920,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-21T23:57:41.579Z"
+      "obtenido": "2026-12-22T13:18:24.024Z"
     }
   }
 }
