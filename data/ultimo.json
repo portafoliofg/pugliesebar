@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "matba": {
       "datos": {
@@ -85,7 +85,7 @@
           ]
         }
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "dolar": {
       "datos": {
@@ -94,7 +94,7 @@
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-22T18:05:00.000Z"
+            "actualizado": "2026-12-22T18:55:00.000Z"
           },
           "mayorista": {
             "compra": 1619,
@@ -104,105 +104,105 @@
           "mep": {
             "compra": 1662.6,
             "venta": 1673.7,
-            "actualizado": "2026-12-22T21:03:00.000Z"
+            "actualizado": "2026-12-23T00:21:00.000Z"
           },
           "ccl": {
             "compra": 1756.2,
             "venta": 1757.6,
-            "actualizado": "2026-12-22T21:03:00.000Z"
+            "actualizado": "2026-12-23T00:21:00.000Z"
           },
           "blue": {
             "compra": 1685,
             "venta": 1705,
-            "actualizado": "2026-12-22T21:03:00.000Z"
+            "actualizado": "2026-12-23T00:21:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-22T18:05:00.000Z"
+            "actualizado": "2026-12-22T18:55:00.000Z"
           },
           "cripto": {
-            "compra": 1752.54,
-            "venta": 1755.56,
-            "actualizado": "2026-12-22T21:03:00.000Z"
+            "compra": 1752.55,
+            "venta": 1756.51,
+            "actualizado": "2026-12-23T00:21:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-22",
-                "min": 23.1,
-                "max": 29.9,
-                "lluviaMm": 1.6,
-                "probLluvia": 98,
+                "fecha": "2026-12-23",
+                "min": 21.2,
+                "max": 30.2,
+                "lluviaMm": 2.2,
+                "probLluvia": 74,
                 "codigo": 53,
                 "helada": false
               },
               {
-                "fecha": "2026-12-23",
-                "min": 21.5,
-                "max": 29.7,
-                "lluviaMm": 2.6,
-                "probLluvia": 71,
-                "codigo": 95,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-24",
-                "min": 22.3,
-                "max": 26.1,
-                "lluviaMm": 18.6,
-                "probLluvia": 89,
-                "codigo": 95,
+                "min": 22.1,
+                "max": 26.9,
+                "lluviaMm": 18.8,
+                "probLluvia": 98,
+                "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-25",
-                "min": 20.8,
-                "max": 32.9,
-                "lluviaMm": 9,
-                "probLluvia": 65,
-                "codigo": 81,
+                "min": 21,
+                "max": 30.4,
+                "lluviaMm": 3.5,
+                "probLluvia": 46,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 18.6,
+                "min": 18.9,
                 "max": 26.2,
-                "lluviaMm": 0.2,
-                "probLluvia": 51,
-                "codigo": 51,
+                "lluviaMm": 0,
+                "probLluvia": 39,
+                "codigo": 1,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 16.4,
-                "max": 25.9,
-                "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 2,
+                "min": 16.6,
+                "max": 26,
+                "lluviaMm": 1.5,
+                "probLluvia": 8,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-28",
-                "min": 16.7,
-                "max": 27.5,
+                "min": 16.1,
+                "max": 27.9,
                 "lluviaMm": 0,
                 "probLluvia": 2,
                 "codigo": 0,
                 "helada": false
+              },
+              {
+                "fecha": "2026-12-29",
+                "min": 18.8,
+                "max": 33.5,
+                "lluviaMm": 0,
+                "probLluvia": 10,
+                "codigo": 0,
+                "helada": false
               }
             ],
-            "lluviaTotal": 32,
+            "lluviaTotal": 26,
             "hayHelada": false
           },
           {
@@ -210,158 +210,160 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-22",
-                "min": 22.4,
-                "max": 30.1,
-                "lluviaMm": 3.9,
-                "probLluvia": 100,
-                "codigo": 95,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-23",
-                "min": 21.5,
-                "max": 29.9,
-                "lluviaMm": 2.3,
-                "probLluvia": 76,
-                "codigo": 55,
+                "min": 21.8,
+                "max": 29.4,
+                "lluviaMm": 2.6,
+                "probLluvia": 82,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-24",
                 "min": 22,
-                "max": 28.8,
-                "lluviaMm": 27.6,
-                "probLluvia": 96,
+                "max": 28.6,
+                "lluviaMm": 20,
+                "probLluvia": 95,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-25",
-                "min": 20.7,
-                "max": 31.7,
-                "lluviaMm": 5.9,
-                "probLluvia": 54,
-                "codigo": 80,
+                "min": 21.5,
+                "max": 31.6,
+                "lluviaMm": 6.2,
+                "probLluvia": 49,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 17.9,
+                "min": 18.5,
                 "max": 26.9,
                 "lluviaMm": 0,
-                "probLluvia": 29,
+                "probLluvia": 20,
                 "codigo": 1,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 16,
-                "max": 26.2,
+                "min": 15.5,
+                "max": 25.9,
                 "lluviaMm": 0,
-                "probLluvia": 4,
-                "codigo": 1,
+                "probLluvia": 8,
+                "codigo": 2,
                 "helada": false
               },
               {
                 "fecha": "2026-12-28",
-                "min": 16.5,
-                "max": 27.5,
+                "min": 16.6,
+                "max": 28.3,
                 "lluviaMm": 0,
-                "probLluvia": 4,
-                "codigo": 3,
+                "probLluvia": 2,
+                "codigo": 2,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-29",
+                "min": 18.2,
+                "max": 31.4,
+                "lluviaMm": 0,
+                "probLluvia": 6,
+                "codigo": 0,
                 "helada": false
               }
             ],
-            "lluviaTotal": 39.699999999999996,
+            "lluviaTotal": 28.8,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "titulares": [
           {
-            "titulo": "Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobre la importación de productos veterinarios",
-            "link": "https://www.lanacion.com.ar/economia/campo/reves-la-justicia-declaro-inconstitucionales-cinco-resoluciones-del-senasa-sobre-la-importacion-de-nid22122026/",
-            "fecha": "2026-12-22T22:29:55.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "La Corte dejó firme el sobreseimiento de Domingo Cavallo por la venta del predio a la Sociedad Rural Argentina",
-            "link": "https://www.lanacion.com.ar/economia/campo/la-corte-dejo-firme-el-sobreseimiento-de-domingo-cavallo-por-la-venta-del-predio-a-la-sociedad-rural-nid22122026/",
-            "fecha": "2026-12-22T22:08:30.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "Se aprobó la nueva ley de cabotaje y los costos logísticos internos podrían bajar hasta 85%",
-            "link": "https://www.infocampo.com.ar/se-aprobo-la-nueva-ley-de-cabotaje-y-los-costos-logisticos-internos-podrian-bajar-hasta-85/",
-            "fecha": "2026-12-22T21:50:46.000Z",
+            "titulo": "Clima Hoy en Córdoba, el pronóstico del tiempo para este 23 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-cordoba-el-pronostico-del-tiempo-para-este-23-diciembre-2026/",
+            "fecha": "2026-12-23T04:20:25.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "José, el rebelde: Voytenco asumió un nuevo mandato al frente de la UATRE, mientras se mantiene la disputa judicial contra el gobierno por la intervención del gremio",
-            "link": "https://bichosdecampo.com/jose-el-rebelde-voytenco-asumio-un-nuevo-mandato-al-frente-de-la-uatre-mientras-se-mantiene-la-disputa-judicial-contra-el-gobierno-por-la-intervencion-del-gremio/",
-            "fecha": "2026-12-22T21:44:46.000Z",
+            "titulo": "Se aprobó en el Congreso el marco normativo para desarrollar mercados de carbono: Todo lo que tenés que saber al respecto",
+            "link": "https://bichosdecampo.com/se-aprobo-en-el-congreso-el-marco-normativo-para-desarrollar-mercados-de-carbono-todo-lo-que-tenes-que-saber-al-respecto/",
+            "fecha": "2026-12-23T04:11:47.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "¡Te lo anticipamos! El precio del trigo argentino está “blindado” por la urgencia de la demanda brasileña",
-            "link": "https://bichosdecampo.com/te-lo-anticipamos-el-precio-del-trigo-argentino-esta-blindado-por-la-urgencia-de-la-demanda-brasilena/",
-            "fecha": "2026-12-22T21:21:52.000Z",
+            "titulo": "Clima hoy en Salta, el pronóstico del tiempo para este 23 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-salta-el-pronostico-del-tiempo-para-este-23-diciembre-2026/",
+            "fecha": "2026-12-23T04:10:06.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Productos veterinarios: La Justicia declaró inconstitucional el régimen de autorización por equivalencia del Senasa",
+            "link": "https://bichosdecampo.com/productos-veterinarios-la-justicia-declaro-inconstitucional-el-regimen-de-autorizacion-por-equivalencia-del-senasa/",
+            "fecha": "2026-12-23T02:00:50.000Z",
             "fuente": "Bichos de Campo"
+          },
+          {
+            "titulo": "Cabotaje: en el agro celebraron la ley, pero piden cuidar la competencia leal de la bandera local y destrabar trabas burocráticas",
+            "link": "https://www.lanacion.com.ar/economia/campo/cabotaje-en-el-agro-celebraron-la-ley-pero-piden-cuidar-la-competencia-leal-de-la-bandera-local-y-nid22122026/",
+            "fecha": "2026-12-22T23:52:20.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "Investigan una repentina desaparición de 199 ovejas",
+            "link": "https://www.lanacion.com.ar/economia/campo/investigan-una-sospechosa-desaparicion-de-199-ovejas-nid22122026/",
+            "fecha": "2026-12-22T22:54:32.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "La comisión directiva de UATRE asumió un nuevo período de gestión, tras la intervención judicial",
+            "link": "https://www.clarin.com/rural/comision-directiva-uatre-asumio-nuevo-periodo-gestion-intervencion-judicial_0_oVi3brhs2j.html",
+            "fecha": "2026-12-22T21:17:40.000Z",
+            "fuente": "Clarín Rural"
           },
           {
             "titulo": "Bombas de calcio: el descubrimiento que podría abrir nuevas puertas para mejorar raíces, semillas y tolerancia al estrés en los cultivos",
             "link": "https://www.todoagro.com.ar/bombas-de-calcio-el-descubrimiento-que-podria-abrir-nuevas-puertas-para-mejorar-raices-semillas-y-tolerancia-al-estres-en-los-cultivos/",
             "fecha": "2026-12-22T20:46:13.000Z",
             "fuente": "TodoAgro"
-          },
-          {
-            "titulo": "\"De las tormentas más fuertes que viví\": el impresionante video de una supercelda sobre Isla Verde",
-            "link": "https://news.agrofy.com.ar/noticia/217262/de-tormentas-mas-fuertes-vivi-impresionante-video-supercelda-isla-verde",
-            "fecha": "2026-12-22T18:57:00.000Z",
-            "fuente": "Agrofy News"
-          },
-          {
-            "titulo": "Cheques en dólares y créditos todo el año: lo que piden los fabricantes de maquinaria agrícola para 2027",
-            "link": "https://news.agrofy.com.ar/noticia/217265/cheques-dolares-creditos-todo-ano-lo-piden-fabricantes-maquinaria-agricola-2027",
-            "fecha": "2026-12-22T18:49:00.000Z",
-            "fuente": "Agrofy News"
           }
         ],
-        "errores": []
+        "errores": [
+          "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
+        ]
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "cbot": {
       "datos": {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-23",
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.6575,
-            "usdTonelada": 465.08338275
+            "usdBushel": 12.72,
+            "usdTonelada": 467.379864
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.4325,
-            "usdTonelada": 174.49821675
+            "usdBushel": 4.43,
+            "usdTonelada": 174.39979699999998
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.4875,
-            "usdTonelada": 201.63105374999998
+            "usdBushel": 5.4825,
+            "usdTonelada": 201.44733524999998
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     },
     "enso": {
       "datos": {
@@ -920,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-22T22:41:03.069Z"
+      "obtenido": "2026-12-23T04:21:16.637Z"
     }
   }
 }
