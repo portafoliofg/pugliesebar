@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     },
     "matba": {
       "datos": {
@@ -94,7 +94,7 @@
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-24T18:05:00.000Z"
+            "actualizado": "2026-12-24T18:55:00.000Z"
           },
           "mayorista": {
             "compra": 1620,
@@ -104,151 +104,71 @@
           "mep": {
             "compra": 1597,
             "venta": 1928.8,
-            "actualizado": "2026-12-24T21:05:00.000Z"
+            "actualizado": "2026-12-24T23:25:00.000Z"
           },
           "ccl": {
             "compra": 1748.8,
             "venta": 1751.3,
-            "actualizado": "2026-12-24T21:05:00.000Z"
+            "actualizado": "2026-12-24T23:25:00.000Z"
           },
           "blue": {
             "compra": 1685,
             "venta": 1705,
-            "actualizado": "2026-12-24T21:05:00.000Z"
+            "actualizado": "2026-12-24T23:25:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-24T18:05:00.000Z"
+            "actualizado": "2026-12-24T18:55:00.000Z"
           },
           "cripto": {
             "compra": 1744.32,
             "venta": 1749.86,
-            "actualizado": "2026-12-24T21:05:00.000Z"
+            "actualizado": "2026-12-24T23:25:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-24",
-                "min": 22,
-                "max": 28.8,
-                "lluviaMm": 22.1,
-                "probLluvia": 100,
-                "codigo": 96,
-                "helada": false
-              },
-              {
                 "fecha": "2026-12-25",
                 "min": 21.6,
-                "max": 30.8,
+                "max": 30.9,
                 "lluviaMm": 12.4,
-                "probLluvia": 92,
+                "probLluvia": 81,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 18.2,
-                "max": 26.2,
-                "lluviaMm": 0.5,
-                "probLluvia": 73,
-                "codigo": 51,
+                "min": 17.9,
+                "max": 25.7,
+                "lluviaMm": 1.4,
+                "probLluvia": 84,
+                "codigo": 55,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 16.1,
-                "max": 26.4,
-                "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 1,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-28",
-                "min": 16.7,
-                "max": 28.4,
-                "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 0,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-29",
-                "min": 19.1,
-                "max": 31.6,
-                "lluviaMm": 0,
-                "probLluvia": 15,
-                "codigo": 1,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-30",
-                "min": 15.5,
-                "max": 27,
-                "lluviaMm": 0.3,
-                "probLluvia": 49,
-                "codigo": 51,
-                "helada": false
-              }
-            ],
-            "lluviaTotal": 35.3,
-            "hayHelada": false
-          },
-          {
-            "nombre": "Villa del Rosario",
-            "provincia": "Córdoba",
-            "dias": [
-              {
-                "fecha": "2026-12-24",
-                "min": 22.5,
-                "max": 29.5,
-                "lluviaMm": 13.9,
-                "probLluvia": 100,
-                "codigo": 96,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-25",
-                "min": 22.1,
-                "max": 30.3,
-                "lluviaMm": 7.3,
-                "probLluvia": 86,
-                "codigo": 95,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-26",
-                "min": 17.3,
-                "max": 26,
-                "lluviaMm": 0.7,
-                "probLluvia": 80,
-                "codigo": 53,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-27",
-                "min": 14.7,
-                "max": 26.2,
+                "min": 15,
+                "max": 26.1,
                 "lluviaMm": 0,
                 "probLluvia": 4,
-                "codigo": 1,
+                "codigo": 45,
                 "helada": false
               },
               {
                 "fecha": "2026-12-28",
-                "min": 16.6,
-                "max": 28.7,
+                "min": 16.9,
+                "max": 28.2,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
@@ -256,35 +176,127 @@
               },
               {
                 "fecha": "2026-12-29",
-                "min": 19.4,
-                "max": 30.9,
+                "min": 18.8,
+                "max": 31.3,
                 "lluviaMm": 0,
-                "probLluvia": 11,
+                "probLluvia": 22,
+                "codigo": 1,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-30",
+                "min": 15.5,
+                "max": 27.5,
+                "lluviaMm": 0.9,
+                "probLluvia": 47,
+                "codigo": 51,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-31",
+                "min": 14,
+                "max": 26.8,
+                "lluviaMm": 0,
+                "probLluvia": 10,
+                "codigo": 0,
+                "helada": false
+              }
+            ],
+            "lluviaTotal": 14.700000000000001,
+            "hayHelada": false
+          },
+          {
+            "nombre": "Villa del Rosario",
+            "provincia": "Córdoba",
+            "dias": [
+              {
+                "fecha": "2026-12-25",
+                "min": 22,
+                "max": 30.3,
+                "lluviaMm": 4.4,
+                "probLluvia": 81,
+                "codigo": 96,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-26",
+                "min": 17.2,
+                "max": 25.9,
+                "lluviaMm": 2.2,
+                "probLluvia": 69,
+                "codigo": 80,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-27",
+                "min": 15,
+                "max": 26.3,
+                "lluviaMm": 0,
+                "probLluvia": 2,
+                "codigo": 1,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-28",
+                "min": 17,
+                "max": 28.5,
+                "lluviaMm": 0,
+                "probLluvia": 0,
+                "codigo": 1,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-29",
+                "min": 19.3,
+                "max": 30.1,
+                "lluviaMm": 0,
+                "probLluvia": 2,
                 "codigo": 1,
                 "helada": false
               },
               {
                 "fecha": "2026-12-30",
                 "min": 15.1,
-                "max": 26.9,
-                "lluviaMm": 0.9,
-                "probLluvia": 47,
+                "max": 27.6,
+                "lluviaMm": 0.6,
+                "probLluvia": 41,
                 "codigo": 51,
+                "helada": false
+              },
+              {
+                "fecha": "2026-12-31",
+                "min": 13.9,
+                "max": 25.7,
+                "lluviaMm": 0,
+                "probLluvia": 10,
+                "codigo": 0,
                 "helada": false
               }
             ],
-            "lluviaTotal": 22.799999999999997,
+            "lluviaTotal": 7.2,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-24",
+        "fecha": "2026-12-25",
         "titulares": [
+          {
+            "titulo": "Clima hoy en San Luis, el pronóstico del tiempo para este 25 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-san-luis-el-pronostico-del-tiempo-para-este-25-diciembre-2026/",
+            "fecha": "2026-12-25T04:05:05.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Clima hoy en Rosario, el pronóstico del tiempo para este 25 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-rosario-el-pronostico-del-tiempo-para-este-25-diciembre-2026/",
+            "fecha": "2026-12-25T04:05:05.000Z",
+            "fuente": "Infocampo"
+          },
           {
             "titulo": "Navidad con seguidilla de “alertas naranja” y lluvias torrenciales en zonas que ya están saturadas",
             "link": "https://bichosdecampo.com/navidad-con-seguidilla-de-alertas-naranja-y-lluvias-torrenciales-en-zonas-que-ya-estan-saturadas/",
@@ -310,18 +322,6 @@
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Con El Niño en su etapa más intensa, el Gobierno lanzó una nueva app para monitorearlo",
-            "link": "https://www.infocampo.com.ar/con-el-nino-en-su-etapa-mas-intensa-el-gobierno-lanzo-una-nueva-app-para-monitorearlo/",
-            "fecha": "2026-12-24T18:30:10.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Santa Fe se entusiasma con la nueva ley de cabotaje: apuesta a reactivar los puertos del centro y norte",
-            "link": "https://www.infocampo.com.ar/santa-fe-se-entusiasma-con-la-nueva-ley-de-cabotaje-apuesta-a-reactivar-los-puertos-del-centro-y-norte/",
-            "fecha": "2026-12-24T18:20:11.000Z",
-            "fuente": "Infocampo"
-          },
-          {
             "titulo": "Cabotaje: una nueva ley busca abaratar el flete de los granos y podría reemplazar miles de camiones en las rutas",
             "link": "https://www.todoagro.com.ar/cabotaje-una-nueva-ley-busca-abaratar-el-flete-de-los-granos-y-podria-reemplazar-miles-de-camiones-en-las-rutas/",
             "fecha": "2026-12-24T13:42:38.000Z",
@@ -338,7 +338,7 @@
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     },
     "cbot": {
       "datos": {
@@ -363,7 +363,7 @@
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-24T22:24:27.581Z"
+      "obtenido": "2026-12-25T04:08:02.005Z"
     }
   }
 }
