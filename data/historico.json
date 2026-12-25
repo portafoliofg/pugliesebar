@@ -2838,19 +2838,6 @@
   },
   "ejecuciones": [
     {
-      "momento": "2026-10-20T10:46:41.301Z",
-      "estado": {
-        "pizarra": "ok",
-        "cbot": "ok",
-        "matba": "ok",
-        "dolar": "ok",
-        "clima": "ok",
-        "noticias": "ok",
-        "enso": "ok",
-        "feriados": "ok"
-      }
-    },
-    {
       "momento": "2026-10-20T16:09:20.958Z",
       "estado": {
         "pizarra": "ok",
@@ -4386,6 +4373,19 @@
     },
     {
       "momento": "2026-12-25T04:08:02.005Z",
+      "estado": {
+        "pizarra": "ok",
+        "cbot": "ok",
+        "matba": "viejo",
+        "dolar": "ok",
+        "clima": "ok",
+        "noticias": "ok",
+        "enso": "ok",
+        "feriados": "ok"
+      }
+    },
+    {
+      "momento": "2026-12-25T12:55:06.384Z",
       "estado": {
         "pizarra": "ok",
         "cbot": "ok",

@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     },
     "matba": {
       "datos": {
@@ -104,17 +104,17 @@
           "mep": {
             "compra": 1597,
             "venta": 1928.8,
-            "actualizado": "2026-12-24T23:25:00.000Z"
+            "actualizado": "2026-12-25T12:05:00.000Z"
           },
           "ccl": {
             "compra": 1748.8,
             "venta": 1751.3,
-            "actualizado": "2026-12-24T23:25:00.000Z"
+            "actualizado": "2026-12-25T12:05:00.000Z"
           },
           "blue": {
             "compra": 1685,
             "venta": 1705,
-            "actualizado": "2026-12-24T23:25:00.000Z"
+            "actualizado": "2026-12-25T12:05:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
@@ -124,11 +124,11 @@
           "cripto": {
             "compra": 1744.32,
             "venta": 1749.86,
-            "actualizado": "2026-12-24T23:25:00.000Z"
+            "actualizado": "2026-12-25T12:05:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     },
     "clima": {
       "datos": {
@@ -140,35 +140,35 @@
             "dias": [
               {
                 "fecha": "2026-12-25",
-                "min": 21.6,
-                "max": 30.9,
-                "lluviaMm": 12.4,
-                "probLluvia": 81,
+                "min": 21.7,
+                "max": 31,
+                "lluviaMm": 8.1,
+                "probLluvia": 96,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 17.9,
-                "max": 25.7,
-                "lluviaMm": 1.4,
-                "probLluvia": 84,
-                "codigo": 55,
+                "min": 18,
+                "max": 26.2,
+                "lluviaMm": 0.3,
+                "probLluvia": 96,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 15,
-                "max": 26.1,
+                "min": 16.1,
+                "max": 26.6,
                 "lluviaMm": 0,
                 "probLluvia": 4,
-                "codigo": 45,
+                "codigo": 0,
                 "helada": false
               },
               {
                 "fecha": "2026-12-28",
-                "min": 16.9,
-                "max": 28.2,
+                "min": 16.6,
+                "max": 28.9,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
@@ -176,33 +176,33 @@
               },
               {
                 "fecha": "2026-12-29",
-                "min": 18.8,
-                "max": 31.3,
-                "lluviaMm": 0,
-                "probLluvia": 22,
-                "codigo": 1,
+                "min": 18.9,
+                "max": 32.8,
+                "lluviaMm": 2.1,
+                "probLluvia": 20,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-30",
-                "min": 15.5,
-                "max": 27.5,
-                "lluviaMm": 0.9,
-                "probLluvia": 47,
-                "codigo": 51,
+                "min": 20.9,
+                "max": 29.3,
+                "lluviaMm": 4.2,
+                "probLluvia": 37,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-31",
-                "min": 14,
-                "max": 26.8,
+                "min": 15.3,
+                "max": 25.4,
                 "lluviaMm": 0,
                 "probLluvia": 10,
-                "codigo": 0,
+                "codigo": 3,
                 "helada": false
               }
             ],
-            "lluviaTotal": 14.700000000000001,
+            "lluviaTotal": 14.7,
             "hayHelada": false
           },
           {
@@ -211,35 +211,35 @@
             "dias": [
               {
                 "fecha": "2026-12-25",
-                "min": 22,
-                "max": 30.3,
-                "lluviaMm": 4.4,
-                "probLluvia": 81,
+                "min": 21.6,
+                "max": 31.1,
+                "lluviaMm": 7.1,
+                "probLluvia": 76,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-26",
-                "min": 17.2,
-                "max": 25.9,
-                "lluviaMm": 2.2,
-                "probLluvia": 69,
-                "codigo": 80,
+                "min": 17.3,
+                "max": 26,
+                "lluviaMm": 0.6,
+                "probLluvia": 89,
+                "codigo": 53,
                 "helada": false
               },
               {
                 "fecha": "2026-12-27",
-                "min": 15,
-                "max": 26.3,
+                "min": 13.8,
+                "max": 26.5,
                 "lluviaMm": 0,
-                "probLluvia": 2,
+                "probLluvia": 6,
                 "codigo": 1,
                 "helada": false
               },
               {
                 "fecha": "2026-12-28",
-                "min": 17,
-                "max": 28.5,
+                "min": 16.2,
+                "max": 28.8,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 1,
@@ -247,78 +247,78 @@
               },
               {
                 "fecha": "2026-12-29",
-                "min": 19.3,
+                "min": 18.9,
                 "max": 30.1,
                 "lluviaMm": 0,
-                "probLluvia": 2,
-                "codigo": 1,
+                "probLluvia": 10,
+                "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-30",
-                "min": 15.1,
-                "max": 27.6,
-                "lluviaMm": 0.6,
+                "min": 19.9,
+                "max": 27.7,
+                "lluviaMm": 7.2,
                 "probLluvia": 41,
-                "codigo": 51,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2026-12-31",
-                "min": 13.9,
-                "max": 25.7,
+                "min": 14.2,
+                "max": 24.4,
                 "lluviaMm": 0,
-                "probLluvia": 10,
+                "probLluvia": 8,
                 "codigo": 0,
                 "helada": false
               }
             ],
-            "lluviaTotal": 7.2,
+            "lluviaTotal": 14.899999999999999,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2026-12-25",
         "titulares": [
           {
-            "titulo": "Clima hoy en San Luis, el pronóstico del tiempo para este 25 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-san-luis-el-pronostico-del-tiempo-para-este-25-diciembre-2026/",
-            "fecha": "2026-12-25T04:05:05.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Clima hoy en Rosario, el pronóstico del tiempo para este 25 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-rosario-el-pronostico-del-tiempo-para-este-25-diciembre-2026/",
-            "fecha": "2026-12-25T04:05:05.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Navidad con seguidilla de “alertas naranja” y lluvias torrenciales en zonas que ya están saturadas",
-            "link": "https://bichosdecampo.com/navidad-con-seguidilla-de-alertas-naranja-y-lluvias-torrenciales-en-zonas-que-ya-estan-saturadas/",
-            "fecha": "2026-12-24T22:21:06.000Z",
+            "titulo": "Fue ratificado el juez que lleva la quiebra de Sancor y ahora sí podría destrabarse antes de fin de año la agenda para la venta de los últimos activos",
+            "link": "https://bichosdecampo.com/fue-ratificado-el-juez-que-lleva-la-quiebra-de-sancor-y-ahora-si-podria-destrabarse-antes-de-fin-de-ano-la-agenda-para-la-venta-de-los-ultimos-activos/",
+            "fecha": "2026-12-25T12:50:13.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Pesimismo empedernido: Los fondos agrícolas siguen apostando fuerte contra el maíz en Chicago",
-            "link": "https://bichosdecampo.com/pesimismo-empedernido-los-fondos-agricolas-siguen-apostando-fuerte-contra-el-maiz-en-chicago/",
-            "fecha": "2026-12-24T21:54:00.000Z",
+            "titulo": "El dilema de la miel: Eduardo Malis dice que la fusión entre Senasa e INAL es una buena idea, pero desconfía porque no se amplió presupuesto ni se modificó la metodología de los controles",
+            "link": "https://bichosdecampo.com/el-dilema-de-la-miel-eduardo-malis-dice-que-la-fusion-entre-senasa-e-inal-es-una-buena-idea-pero-desconfia-porque-no-se-amplio-presupuesto-ni-se-modifico-la-metodologia-de-los-controles/",
+            "fecha": "2026-12-25T12:33:12.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "La Navidad gaucha: los pesebres criollos y una Nochebuena con guitarreros, fogones y pasteles",
-            "link": "https://www.lanacion.com.ar/economia/campo/la-navidad-gaucha-los-pesebres-criollos-y-una-nochebuena-con-guitarreros-fogones-y-pasteles-nid24122026/",
-            "fecha": "2026-12-24T19:37:35.000Z",
+            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 25 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-25-diciembre-2026/",
+            "fecha": "2026-12-25T10:00:26.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+            "link": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
+            "fecha": "2026-12-25T10:00:00.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Alarma en Córdoba: una temible plaga suma hasta US$50 por hectárea al costo del maíz",
-            "link": "https://www.lanacion.com.ar/economia/campo/alarma-en-cordoba-una-temible-plaga-suma-hasta-us50-por-hectarea-al-costo-del-maiz-nid24122026/",
-            "fecha": "2026-12-24T19:11:27.000Z",
+            "titulo": "Clima hoy en Mendoza, el pronóstico del tiempo para este 25 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-mendoza-el-pronostico-del-tiempo-para-este-25-diciembre-2026/",
+            "fecha": "2026-12-25T09:00:25.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
+            "link": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
+            "fecha": "2026-12-25T07:00:59.000Z",
             "fuente": "La Nación Campo"
           },
           {
@@ -338,7 +338,7 @@
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     },
     "cbot": {
       "datos": {
@@ -363,7 +363,7 @@
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-25T04:08:02.005Z"
+      "obtenido": "2026-12-25T12:55:06.384Z"
     }
   }
 }
