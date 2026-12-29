@@ -26,66 +26,66 @@
           }
         }
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "matba": {
       "datos": {
-        "fecha": "2026-12-23",
+        "fecha": "2026-12-28",
         "granos": {
           "soja": [
             {
               "posicion": "MAY27",
-              "usdTonelada": 342.5,
-              "fecha": "2026-12-23"
+              "usdTonelada": 340.3,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 351.9,
-              "fecha": "2026-12-23"
+              "usdTonelada": 349.8,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "NOV27",
-              "usdTonelada": 363.3,
-              "fecha": "2026-12-23"
+              "usdTonelada": 360.3,
+              "fecha": "2026-12-28"
             }
           ],
           "maiz": [
             {
               "posicion": "ABR27",
-              "usdTonelada": 183.2,
-              "fecha": "2026-12-23"
+              "usdTonelada": 182,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 185,
-              "fecha": "2026-12-23"
+              "usdTonelada": 184,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "DIC27",
-              "usdTonelada": 193.9,
-              "fecha": "2026-12-23"
+              "usdTonelada": 193,
+              "fecha": "2026-12-28"
             }
           ],
           "trigo": [
             {
               "posicion": "ENE27",
-              "usdTonelada": 211.2,
-              "fecha": "2026-12-23"
+              "usdTonelada": 209,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "JUL27",
-              "usdTonelada": 223,
-              "fecha": "2026-12-23"
+              "usdTonelada": 221,
+              "fecha": "2026-12-28"
             },
             {
               "posicion": "DIC27",
-              "usdTonelada": 218,
-              "fecha": "2026-12-23"
+              "usdTonelada": 216.5,
+              "fecha": "2026-12-28"
             }
           ]
         }
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "dolar": {
       "datos": {
@@ -94,41 +94,41 @@
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-28T12:05:00.000Z"
+            "actualizado": "2026-12-28T21:55:00.000Z"
           },
           "mayorista": {
             "compra": 1621,
             "venta": 1630,
-            "actualizado": "2026-12-28T10:09:00.000Z"
+            "actualizado": "2026-12-28T18:17:00.000Z"
           },
           "mep": {
-            "compra": 1658.5,
-            "venta": 1662.1,
-            "actualizado": "2026-12-28T15:05:00.000Z"
+            "compra": 1646.2,
+            "venta": 1652,
+            "actualizado": "2026-12-28T22:18:00.000Z"
           },
           "ccl": {
-            "compra": 1755.1,
-            "venta": 1755.6,
-            "actualizado": "2026-12-28T15:05:00.000Z"
+            "compra": 1742.4,
+            "venta": 1743.5,
+            "actualizado": "2026-12-28T22:18:00.000Z"
           },
           "blue": {
             "compra": 1700,
             "venta": 1720,
-            "actualizado": "2026-12-28T15:05:00.000Z"
+            "actualizado": "2026-12-28T22:18:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-28T12:05:00.000Z"
+            "actualizado": "2026-12-28T21:55:00.000Z"
           },
           "cripto": {
-            "compra": 1757.08,
-            "venta": 1763.04,
-            "actualizado": "2026-12-28T15:05:00.000Z"
+            "compra": 1745.48,
+            "venta": 1748.74,
+            "actualizado": "2026-12-28T22:18:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "clima": {
       "datos": {
@@ -141,7 +141,7 @@
               {
                 "fecha": "2026-12-28",
                 "min": 18.1,
-                "max": 29.7,
+                "max": 30.7,
                 "lluviaMm": 0,
                 "probLluvia": 4,
                 "codigo": 2,
@@ -149,26 +149,26 @@
               },
               {
                 "fecha": "2026-12-29",
-                "min": 20,
-                "max": 32.2,
-                "lluviaMm": 0.5,
-                "probLluvia": 38,
-                "codigo": 51,
+                "min": 20.4,
+                "max": 32.7,
+                "lluviaMm": 0,
+                "probLluvia": 41,
+                "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2026-12-30",
-                "min": 16.7,
-                "max": 26.1,
-                "lluviaMm": 13.2,
-                "probLluvia": 76,
-                "codigo": 95,
+                "min": 17.9,
+                "max": 27.4,
+                "lluviaMm": 5,
+                "probLluvia": 73,
+                "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-31",
-                "min": 14.2,
-                "max": 24,
+                "min": 14.1,
+                "max": 25.5,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
@@ -176,33 +176,33 @@
               },
               {
                 "fecha": "2027-01-01",
-                "min": 15.3,
-                "max": 27.5,
+                "min": 15.8,
+                "max": 29.6,
                 "lluviaMm": 0,
-                "probLluvia": 0,
+                "probLluvia": 2,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-02",
-                "min": 16.5,
-                "max": 29,
+                "min": 17.9,
+                "max": 30.4,
                 "lluviaMm": 0,
-                "probLluvia": 5,
+                "probLluvia": 10,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 20.1,
-                "max": 27.5,
-                "lluviaMm": 11.4,
-                "probLluvia": 30,
-                "codigo": 95,
+                "min": 20,
+                "max": 25.6,
+                "lluviaMm": 6.6,
+                "probLluvia": 32,
+                "codigo": 80,
                 "helada": false
               }
             ],
-            "lluviaTotal": 25.1,
+            "lluviaTotal": 11.6,
             "hayHelada": false
           },
           {
@@ -212,34 +212,34 @@
               {
                 "fecha": "2026-12-28",
                 "min": 18.6,
-                "max": 29.3,
-                "lluviaMm": 0.1,
-                "probLluvia": 27,
-                "codigo": 51,
-                "helada": false
-              },
-              {
-                "fecha": "2026-12-29",
-                "min": 21,
-                "max": 31.7,
+                "max": 29.6,
                 "lluviaMm": 0,
-                "probLluvia": 26,
+                "probLluvia": 20,
                 "codigo": 3,
                 "helada": false
               },
               {
+                "fecha": "2026-12-29",
+                "min": 21.1,
+                "max": 32,
+                "lluviaMm": 0,
+                "probLluvia": 38,
+                "codigo": 2,
+                "helada": false
+              },
+              {
                 "fecha": "2026-12-30",
-                "min": 16.6,
-                "max": 26.7,
-                "lluviaMm": 8.1,
-                "probLluvia": 68,
+                "min": 17.5,
+                "max": 27.2,
+                "lluviaMm": 9,
+                "probLluvia": 75,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2026-12-31",
-                "min": 13.5,
-                "max": 24.1,
+                "min": 13.7,
+                "max": 24.5,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 0,
@@ -247,98 +247,98 @@
               },
               {
                 "fecha": "2027-01-01",
-                "min": 14.1,
-                "max": 27.1,
+                "min": 15.2,
+                "max": 27.7,
                 "lluviaMm": 0,
                 "probLluvia": 0,
-                "codigo": 2,
-                "helada": false
-              },
-              {
-                "fecha": "2027-01-02",
-                "min": 16.5,
-                "max": 28.5,
-                "lluviaMm": 0,
-                "probLluvia": 4,
                 "codigo": 3,
                 "helada": false
               },
               {
+                "fecha": "2027-01-02",
+                "min": 17.1,
+                "max": 29.1,
+                "lluviaMm": 0,
+                "probLluvia": 7,
+                "codigo": 2,
+                "helada": false
+              },
+              {
                 "fecha": "2027-01-03",
-                "min": 19.6,
-                "max": 28.3,
-                "lluviaMm": 10.2,
-                "probLluvia": 25,
-                "codigo": 55,
+                "min": 19.3,
+                "max": 28,
+                "lluviaMm": 2.4,
+                "probLluvia": 29,
+                "codigo": 51,
                 "helada": false
               }
             ],
-            "lluviaTotal": 18.4,
+            "lluviaTotal": 11.4,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2026-12-28",
         "titulares": [
           {
-            "titulo": "¡Comenzó el verano y se repite un clásico! La aviación agrícola ofrece su apoyo para enfrentar las crecientes poblaciones de mosquitos, esta vez incentivadas por las inundaciones",
-            "link": "https://bichosdecampo.com/comenzo-el-verano-y-se-repite-un-clasico-la-aviacion-agricola-ofrece-su-apoyo-para-enfrentar-las-crecientes-poblaciones-de-mosquitos-esta-vez-incentivadas-por-las-inundaciones/",
-            "fecha": "2026-12-28T15:16:37.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Dólar BLUE HOY: a cuánto cotiza el 28 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/dolar-blue-hoy-a-cuanto-cotiza-el-28-diciembre-2026/",
-            "fecha": "2026-12-28T15:15:38.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Despoblamiento rural: en 20 años, más de 600.000 argentinos se fueron del campo a la ciudad",
-            "link": "https://www.infocampo.com.ar/despoblamiento-rural-en-20-anos-mas-de-600-000-argentinos-se-fueron-del-campo-a-la-ciudad/",
-            "fecha": "2026-12-28T15:02:35.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "El lado B de la cadena de la carne vacuna: Cae el consumo, los carniceros hacen malabares para cubrir sus costos y los frigoríficos se descapitalizan",
-            "link": "https://bichosdecampo.com/el-lado-b-de-la-cadena-de-la-carne-vacuna-cae-el-consumo-los-carniceros-hacen-malabares-para-cubrir-sus-costos-y-los-frigorificos-se-descapitalizan/",
-            "fecha": "2026-12-28T14:32:59.000Z",
-            "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "Semillas. El Gobierno reorganizó las oficinas de un organismo clave para el campo en todo el país: así es la nueva estructura",
-            "link": "https://www.lanacion.com.ar/economia/campo/semillas-el-gobierno-reorganizo-las-oficinas-de-un-organismo-clave-para-el-campo-en-todo-el-pais-asi-nid28122026/",
-            "fecha": "2026-12-28T12:25:17.000Z",
+            "titulo": "Maíz tardío: el abecé para ganar rendimiento ante la buena disponibilidad de agua",
+            "link": "https://www.lanacion.com.ar/economia/campo/maiz-tardio-el-abece-para-ganar-rendimiento-ante-la-buena-disponibilidad-de-agua-nid28122026/",
+            "fecha": "2026-12-28T23:18:38.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Santa Fe activa una emergencia inédita para proteger al ganado de islas",
-            "link": "https://www.todoagro.com.ar/santa-fe-activa-una-emergencia-inedita-para-proteger-al-ganado-de-islas/",
-            "fecha": "2026-12-28T12:14:13.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "¿En qué zona del norte de la región pampeana se lograron obtener las partidas de trigo con los mejores niveles de calidad panadera?",
+            "link": "https://bichosdecampo.com/en-que-zona-del-norte-de-la-region-pampeana-se-lograron-obtener-las-partidas-de-trigo-con-los-mejores-niveles-de-calidad-panadera/",
+            "fecha": "2026-12-28T23:14:56.000Z",
+            "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "El 50% de los productores considera que el Gobierno no cumplió sus expectativas",
-            "link": "https://www.todoagro.com.ar/el-50-de-los-productores-considera-que-el-gobierno-no-cumplio-sus-expectativas/",
-            "fecha": "2026-12-28T12:01:14.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "¿Qué pasa con los mosquitos en Córdoba? Productores del norte provincial denuncian una invasión que ya provoca mortandad de animales",
+            "link": "https://bichosdecampo.com/que-pasa-con-los-mosquitos-en-cordoba-productores-del-norte-provincial-denuncian-una-invasion-que-ya-provoca-mortandad-de-animales/",
+            "fecha": "2026-12-28T22:44:17.000Z",
+            "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "El precio internacional de la carne cierra 2026 a la baja: qué sucedió con las exportaciones argentinas",
-            "link": "https://www.clarin.com/rural/precio-internacional-carne-cierra-2026-baja-sucedio-exportaciones-argentinas_0_fCq1nmuuG2.html",
-            "fecha": "2026-12-28T11:53:50.000Z",
+            "titulo": "Cuba: qué produce, a quién le vende y por qué depende de las importaciones",
+            "link": "https://www.lanacion.com.ar/economia/campo/cuba-que-produce-a-quien-le-vende-y-por-que-depende-de-las-importaciones-nid28122026/",
+            "fecha": "2026-12-28T22:11:54.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "“El desafío de las economías regionales es cómo superar las crisis sin llegar del otro lado con menos productores”",
+            "link": "https://www.infocampo.com.ar/el-desafio-de-las-economias-regionales-es-como-superar-las-crisis-sin-llegar-del-otro-lado-con-menos-productores/",
+            "fecha": "2026-12-28T21:53:46.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Alarma en el norte cordobés: una invasión de mosquitos “de inundación” provoca mortandad de animales",
+            "link": "https://www.infocampo.com.ar/alarma-en-el-norte-cordobes-una-invasion-de-mosquitos-de-inundacion-provoca-mortandad-de-animales/",
+            "fecha": "2026-12-28T20:43:46.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "El precio de la soja cayó casi 2% en Chicago por las lluvias en Brasil y la tensión comercial entre Estados Unidos y China",
+            "link": "https://www.clarin.com/rural/precio-soja-cayo-2-chicago-lluvias-brasil-tension-comercial-estados-unidos-china_0_JCrhSdWpLY.html",
+            "fecha": "2026-12-28T20:01:58.000Z",
             "fuente": "Clarín Rural"
+          },
+          {
+            "titulo": "Trabajar y vivir a oscuras en el campo: denuncian cortes de luz de hasta cinco días y reclaman respuestas urgentes",
+            "link": "https://www.todoagro.com.ar/trabajar-y-vivir-a-oscuras-en-el-campo-denuncian-cortes-de-luz-de-hasta-cinco-dias-y-reclama-respuestas-urgentes/",
+            "fecha": "2026-12-28T19:24:34.000Z",
+            "fuente": "TodoAgro"
           }
         ],
         "errores": [
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "cbot": {
       "datos": {
@@ -346,24 +346,24 @@
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.55,
-            "usdTonelada": 461.13343499999996
+            "usdBushel": 12.5525,
+            "usdTonelada": 461.22529425
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.38,
-            "usdTonelada": 172.431402
+            "usdBushel": 4.3875,
+            "usdTonelada": 172.72666125
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.4075,
-            "usdTonelada": 198.69155775
+            "usdBushel": 5.3925,
+            "usdTonelada": 198.14040225
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-28T15:18:48.338Z"
+      "obtenido": "2026-12-29T01:24:42.270Z"
     }
   }
 }
