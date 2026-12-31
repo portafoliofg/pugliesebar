@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     },
     "matba": {
       "datos": {
@@ -94,7 +94,7 @@
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-30T21:55:00.000Z"
+            "actualizado": "2026-12-30T13:05:00.000Z"
           },
           "mayorista": {
             "compra": 1621,
@@ -104,31 +104,31 @@
           "mep": {
             "compra": 1641.4,
             "venta": 1667.5,
-            "actualizado": "2026-12-31T00:57:00.000Z"
+            "actualizado": "2026-12-31T13:07:00.000Z"
           },
           "ccl": {
             "compra": 1742.2,
             "venta": 1750.6,
-            "actualizado": "2026-12-31T00:57:00.000Z"
+            "actualizado": "2026-12-31T13:07:00.000Z"
           },
           "blue": {
             "compra": 1695,
             "venta": 1715,
-            "actualizado": "2026-12-31T00:57:00.000Z"
+            "actualizado": "2026-12-31T13:07:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-30T21:55:00.000Z"
+            "actualizado": "2026-12-30T13:05:00.000Z"
           },
           "cripto": {
-            "compra": 1752.8,
-            "venta": 1756.6,
-            "actualizado": "2026-12-31T00:57:00.000Z"
+            "compra": 1752.68,
+            "venta": 1758.02,
+            "actualizado": "2026-12-31T13:07:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     },
     "clima": {
       "datos": {
@@ -140,17 +140,17 @@
             "dias": [
               {
                 "fecha": "2026-12-31",
-                "min": 13.9,
-                "max": 24.7,
+                "min": 13.6,
+                "max": 24.9,
                 "lluviaMm": 0,
                 "probLluvia": 0,
-                "codigo": 3,
+                "codigo": 1,
                 "helada": false
               },
               {
                 "fecha": "2027-01-01",
-                "min": 16.5,
-                "max": 27.6,
+                "min": 16.2,
+                "max": 26.7,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -158,51 +158,51 @@
               },
               {
                 "fecha": "2027-01-02",
-                "min": 17.7,
-                "max": 27.5,
+                "min": 17.5,
+                "max": 28.5,
                 "lluviaMm": 0,
-                "probLluvia": 17,
+                "probLluvia": 6,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 20.1,
-                "max": 29.6,
-                "lluviaMm": 5.5,
-                "probLluvia": 69,
+                "min": 18.8,
+                "max": 30.1,
+                "lluviaMm": 5,
+                "probLluvia": 47,
                 "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2027-01-04",
-                "min": 20.6,
-                "max": 31.3,
-                "lluviaMm": 2.2,
-                "probLluvia": 31,
+                "min": 19.9,
+                "max": 31.2,
+                "lluviaMm": 1.8,
+                "probLluvia": 39,
                 "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2027-01-05",
-                "min": 19.9,
-                "max": 31.7,
-                "lluviaMm": 1.2,
-                "probLluvia": 27,
-                "codigo": 51,
+                "min": 21.4,
+                "max": 31.9,
+                "lluviaMm": 3.3,
+                "probLluvia": 35,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2027-01-06",
-                "min": 20.9,
-                "max": 28.7,
-                "lluviaMm": 26,
-                "probLluvia": 83,
+                "min": 21.5,
+                "max": 31.5,
+                "lluviaMm": 38.7,
+                "probLluvia": 81,
                 "codigo": 96,
                 "helada": false
               }
             ],
-            "lluviaTotal": 34.9,
+            "lluviaTotal": 48.800000000000004,
             "hayHelada": false
           },
           {
@@ -211,134 +211,132 @@
             "dias": [
               {
                 "fecha": "2026-12-31",
-                "min": 13.3,
-                "max": 24.3,
+                "min": 12.7,
+                "max": 24.6,
                 "lluviaMm": 0,
                 "probLluvia": 0,
-                "codigo": 2,
+                "codigo": 0,
                 "helada": false
               },
               {
                 "fecha": "2027-01-01",
-                "min": 15.3,
-                "max": 27.1,
+                "min": 14.7,
+                "max": 26.6,
                 "lluviaMm": 0,
-                "probLluvia": 4,
+                "probLluvia": 0,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-02",
-                "min": 17.7,
-                "max": 26.8,
+                "min": 16.5,
+                "max": 27.6,
                 "lluviaMm": 0,
-                "probLluvia": 17,
+                "probLluvia": 6,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 20.1,
-                "max": 28.9,
-                "lluviaMm": 7.4,
-                "probLluvia": 55,
-                "codigo": 95,
-                "helada": false
-              },
-              {
-                "fecha": "2027-01-04",
-                "min": 21.2,
-                "max": 30.7,
-                "lluviaMm": 0.3,
-                "probLluvia": 16,
+                "min": 18.9,
+                "max": 29.5,
+                "lluviaMm": 0.1,
+                "probLluvia": 22,
                 "codigo": 51,
                 "helada": false
               },
               {
-                "fecha": "2027-01-05",
-                "min": 20.9,
-                "max": 32.2,
+                "fecha": "2027-01-04",
+                "min": 19.9,
+                "max": 30.6,
                 "lluviaMm": 0,
-                "probLluvia": 24,
+                "probLluvia": 12,
                 "codigo": 3,
                 "helada": false
               },
               {
+                "fecha": "2027-01-05",
+                "min": 21.6,
+                "max": 31.6,
+                "lluviaMm": 0,
+                "probLluvia": 26,
+                "codigo": 2,
+                "helada": false
+              },
+              {
                 "fecha": "2027-01-06",
-                "min": 21.7,
-                "max": 28.7,
-                "lluviaMm": 32,
-                "probLluvia": 80,
+                "min": 22.1,
+                "max": 31.5,
+                "lluviaMm": 33.8,
+                "probLluvia": 73,
                 "codigo": 96,
                 "helada": false
               }
             ],
-            "lluviaTotal": 39.7,
+            "lluviaTotal": 33.9,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2026-12-31",
         "titulares": [
           {
-            "titulo": "Clima Hoy en Córdoba, el pronóstico del tiempo para este 31 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-cordoba-el-pronostico-del-tiempo-para-este-31-diciembre-2026/",
-            "fecha": "2026-12-31T04:20:08.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Clima hoy en Salta, el pronóstico del tiempo para este 31 diciembre 2026",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-salta-el-pronostico-del-tiempo-para-este-31-diciembre-2026/",
-            "fecha": "2026-12-31T04:10:06.000Z",
-            "fuente": "Infocampo"
-          },
-          {
-            "titulo": "Bahillo presentó un amparo colectivo para intentar lograr que el Estado nacional deje de encanutarse los recursos del Fondo de Infraestructura Hídrica",
-            "link": "https://bichosdecampo.com/bahillo-presento-un-amparo-colectivo-para-intentar-lograr-que-el-estado-nacional-deje-de-encanutarse-los-recursos-del-fondo-de-infraestructura-hidrica/",
-            "fecha": "2026-12-31T03:22:39.000Z",
+            "titulo": "Andrea Sarnari se desmarcó y cerró 2026 con viejos reclamos de Federación Agraria: Avisó que el mercado no resuelve todo y que la están pasando mal varias economías regionales",
+            "link": "https://bichosdecampo.com/andrea-sarnari-se-desmarco-y-cerro-2026-con-viejos-reclamos-de-federacion-agraria-aviso-que-el-mercado-no-resuelve-todo-y-que-la-estan-pasando-mal-varias-economias-regionales/",
+            "fecha": "2026-12-31T13:42:31.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígenes de un cambio en el campo",
-            "link": "https://www.lanacion.com.ar/economia/campo/tenia-100-anos-murio-haydee-carrique-de-capelle-una-mujer-ligada-a-los-origenes-de-un-cambio-en-el-nid30122026/",
-            "fecha": "2026-12-31T01:52:09.000Z",
-            "fuente": "La Nación Campo"
+            "titulo": "La liquidación del agro creció 183% interanual en diciembre y superó los US$30.000 millones en 2026",
+            "link": "https://www.todoagro.com.ar/la-liquidacion-del-agro-crecio-183-interanual-en-diciembre-y-supero-los-us30-000-millones-en-2026/",
+            "fecha": "2026-12-31T13:38:52.000Z",
+            "fuente": "TodoAgro"
           },
           {
-            "titulo": "Polémica en Santa Fe: excluirán a veterinarios que opten por vacunar contra la aftosa de forma independiente",
-            "link": "https://www.lanacion.com.ar/economia/campo/polemica-en-santa-fe-excluiran-a-veterinarios-que-opten-por-vacunar-contra-la-aftosa-de-forma-nid30122026/",
-            "fecha": "2026-12-30T23:50:11.000Z",
-            "fuente": "La Nación Campo"
+            "titulo": "Mastellone, Williner y Molfino, entre las diez lácteas que podrán exportar a Colombia con arancel preferencial en 2027",
+            "link": "https://news.agrofy.com.ar/noticia/217327/mastellone-williner-molfino-diez-lacteas-podran-exportar-colombia-arancel-preferencial-2027",
+            "fecha": "2026-12-31T13:19:00.000Z",
+            "fuente": "Agrofy News"
           },
           {
-            "titulo": "Desde su depósito en el Mercado Central, Lady Ortiz coordina una red que abastece a más de 65 comercializadoras agroecológicas, para que esos alimentos “no sean un privilegio de algunos, sino el derecho de todos”",
-            "link": "https://bichosdecampo.com/desde-su-deposito-en-el-mercado-central-lady-ortiz-coordina-una-red-que-abastece-a-mas-de-65-comercializadoras-agroecologicas-para-que-esos-alimentos-no-sean-un-privilegio-de-algunos-sino-el-dere/",
-            "fecha": "2026-12-30T22:21:12.000Z",
+            "titulo": "La venta de vehículos cayó 10,2 % en 2026 y los concesionarios apuestan a la financiación para un 2027 electoral: tres pick ups en el top 10",
+            "link": "https://news.agrofy.com.ar/noticia/217343/venta-vehiculos-cayo-102-2026-concesionarios-apuestan-financiacion-2027-electoral-tres-pick-ups-top",
+            "fecha": "2026-12-31T13:12:36.000Z",
+            "fuente": "Agrofy News"
+          },
+          {
+            "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 31 diciembre 2026",
+            "link": "https://www.infocampo.com.ar/dolar-blue-dolar-hoy-dolar-mep-en-cordoba-31-diciembre-2026/",
+            "fecha": "2026-12-31T13:10:07.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Se aceleraron las exportaciones agrícolas en diciembre, sobre todo gracias al trigo, y el sector llegó finalmente a inyectar divisas por 30 mil millones",
+            "link": "https://bichosdecampo.com/se-aceleraron-las-exportaciones-agricolas-en-diciembre-sobre-todo-gracias-al-trigo-y-el-sector-llego-finalmente-a-inyectar-divisas-por-30-mil-millones/",
+            "fecha": "2026-12-31T13:02:51.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Tras varias postergaciones, entró en vigencia el reglamento antideforestación de la UE: cómo afecta a Argentina",
-            "link": "https://www.clarin.com/rural/varias-postergaciones-entro-vigencia-reglamento-antideforestacion-ue-afecta-argentina_0_UESXq0Bguk.html",
-            "fecha": "2026-12-30T19:27:21.000Z",
-            "fuente": "Clarín Rural"
+            "titulo": "Con una lluvia de dólares en diciembre, el agro liquidó más de U$S 30.000 millones en 2026",
+            "link": "https://www.infocampo.com.ar/con-una-lluvia-de-dolares-en-diciembre-el-agro-liquido-mas-de-us-30-000-millones-en-2026/",
+            "fecha": "2026-12-31T12:59:42.000Z",
+            "fuente": "Infocampo"
           },
           {
-            "titulo": "Tras más de 30 años de actividad, cerró un tambo de Catamarca y despidió a la mayoría de su personal",
-            "link": "https://www.clarin.com/economia/30-anos-actividad-cerro-tambo-catamarca-despidio-mayoria-personal_0_L2R3VKUJz5.html",
-            "fecha": "2026-12-30T17:24:16.000Z",
-            "fuente": "Clarín Rural"
+            "titulo": "La Región Núcleo terminó 2026 con un 22% menos de lluvias, pero diciembre dejó un vuelco: precipitaciones un 63% superiores a lo normal",
+            "link": "https://www.todoagro.com.ar/la-region-nucleo-termino-2026-con-un-22-menos-de-lluvias-pero-diciembre-dejo-un-vuelco-precipitaciones-un-63-superiores-a-lo-normal/",
+            "fecha": "2026-12-31T12:49:19.000Z",
+            "fuente": "TodoAgro"
           }
         ],
-        "errores": [
-          "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
-        ]
+        "errores": []
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     },
     "cbot": {
       "datos": {
@@ -346,24 +344,24 @@
         "granos": {
           "soja": {
             "simbolo": "ZS=F",
-            "usdBushel": 12.685,
-            "usdTonelada": 466.09383449999996
+            "usdBushel": 12.7125,
+            "usdTonelada": 467.10428625
           },
           "maiz": {
             "simbolo": "ZC=F",
-            "usdBushel": 4.445,
-            "usdTonelada": 174.9903155
+            "usdBushel": 4.4275,
+            "usdTonelada": 174.30137725
           },
           "trigo": {
             "simbolo": "ZW=F",
-            "usdBushel": 5.525,
-            "usdTonelada": 203.0089425
+            "usdBushel": 5.4875,
+            "usdTonelada": 201.63105374999998
           }
         },
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +920,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-31T04:39:43.202Z"
+      "obtenido": "2026-12-31T13:45:45.416Z"
     }
   }
 }
