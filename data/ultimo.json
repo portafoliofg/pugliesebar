@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     },
     "matba": {
       "datos": {
@@ -104,17 +104,17 @@
           "mep": {
             "compra": 1641.4,
             "venta": 1667.5,
-            "actualizado": "2027-01-01T01:21:00.000Z"
+            "actualizado": "2027-01-01T14:06:00.000Z"
           },
           "ccl": {
             "compra": 1742.2,
             "venta": 1750.6,
-            "actualizado": "2027-01-01T01:21:00.000Z"
+            "actualizado": "2027-01-01T14:06:00.000Z"
           },
           "blue": {
             "compra": 1695,
             "venta": 1715,
-            "actualizado": "2027-01-01T01:21:00.000Z"
+            "actualizado": "2027-01-01T14:06:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
@@ -122,13 +122,13 @@
             "actualizado": "2026-12-30T21:55:00.000Z"
           },
           "cripto": {
-            "compra": 1753.79,
-            "venta": 1768.75,
-            "actualizado": "2027-01-01T01:21:00.000Z"
+            "compra": 1752.63,
+            "venta": 1767.78,
+            "actualizado": "2027-01-01T14:06:00.000Z"
           }
         }
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     },
     "clima": {
       "datos": {
@@ -140,8 +140,8 @@
             "dias": [
               {
                 "fecha": "2027-01-01",
-                "min": 16.5,
-                "max": 27.6,
+                "min": 16.4,
+                "max": 27.7,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -149,60 +149,60 @@
               },
               {
                 "fecha": "2027-01-02",
-                "min": 17.2,
-                "max": 28.9,
+                "min": 16.9,
+                "max": 29.5,
                 "lluviaMm": 0,
-                "probLluvia": 1,
+                "probLluvia": 2,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 19.6,
-                "max": 31.7,
-                "lluviaMm": 3.4,
-                "probLluvia": 75,
-                "codigo": 55,
+                "min": 19.5,
+                "max": 31.4,
+                "lluviaMm": 4.7,
+                "probLluvia": 69,
+                "codigo": 80,
                 "helada": false
               },
               {
                 "fecha": "2027-01-04",
-                "min": 20.2,
-                "max": 31.5,
-                "lluviaMm": 1.2,
+                "min": 19.7,
+                "max": 31.8,
+                "lluviaMm": 2.7,
                 "probLluvia": 53,
-                "codigo": 95,
+                "codigo": 55,
                 "helada": false
               },
               {
                 "fecha": "2027-01-05",
-                "min": 21.8,
-                "max": 34,
-                "lluviaMm": 0,
-                "probLluvia": 33,
-                "codigo": 2,
+                "min": 20.8,
+                "max": 32.7,
+                "lluviaMm": 1.2,
+                "probLluvia": 27,
+                "codigo": 51,
                 "helada": false
               },
               {
                 "fecha": "2027-01-06",
-                "min": 20.9,
-                "max": 32.9,
-                "lluviaMm": 12.1,
-                "probLluvia": 87,
+                "min": 21.1,
+                "max": 32.7,
+                "lluviaMm": 14.1,
+                "probLluvia": 74,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2027-01-07",
-                "min": 20.7,
-                "max": 29.1,
-                "lluviaMm": 22.4,
-                "probLluvia": 81,
-                "codigo": 96,
+                "min": 20.8,
+                "max": 28.1,
+                "lluviaMm": 14.3,
+                "probLluvia": 76,
+                "codigo": 95,
                 "helada": false
               }
             ],
-            "lluviaTotal": 39.099999999999994,
+            "lluviaTotal": 37,
             "hayHelada": false
           },
           {
@@ -212,7 +212,7 @@
               {
                 "fecha": "2027-01-01",
                 "min": 15.1,
-                "max": 27,
+                "max": 26.4,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -220,125 +220,125 @@
               },
               {
                 "fecha": "2027-01-02",
-                "min": 16.8,
+                "min": 16.6,
                 "max": 28.1,
                 "lluviaMm": 0,
-                "probLluvia": 0,
+                "probLluvia": 2,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 19.4,
-                "max": 30.4,
-                "lluviaMm": 1.7,
-                "probLluvia": 37,
-                "codigo": 95,
-                "helada": false
-              },
-              {
-                "fecha": "2027-01-04",
-                "min": 20.7,
-                "max": 31.3,
+                "min": 19,
+                "max": 29.6,
                 "lluviaMm": 0,
-                "probLluvia": 35,
+                "probLluvia": 29,
                 "codigo": 3,
                 "helada": false
               },
               {
+                "fecha": "2027-01-04",
+                "min": 20.5,
+                "max": 31.4,
+                "lluviaMm": 0.1,
+                "probLluvia": 17,
+                "codigo": 51,
+                "helada": false
+              },
+              {
                 "fecha": "2027-01-05",
-                "min": 21.7,
-                "max": 32.8,
+                "min": 21.4,
+                "max": 32.4,
                 "lluviaMm": 0,
-                "probLluvia": 24,
+                "probLluvia": 25,
                 "codigo": 2,
                 "helada": false
               },
               {
                 "fecha": "2027-01-06",
-                "min": 22.4,
-                "max": 33.1,
-                "lluviaMm": 12.2,
-                "probLluvia": 79,
+                "min": 22.5,
+                "max": 34.3,
+                "lluviaMm": 22,
+                "probLluvia": 69,
                 "codigo": 96,
                 "helada": false
               },
               {
                 "fecha": "2027-01-07",
-                "min": 21.1,
-                "max": 29.4,
-                "lluviaMm": 25,
-                "probLluvia": 78,
-                "codigo": 96,
+                "min": 21.2,
+                "max": 28.5,
+                "lluviaMm": 53.3,
+                "probLluvia": 71,
+                "codigo": 95,
                 "helada": false
               }
             ],
-            "lluviaTotal": 38.9,
+            "lluviaTotal": 75.4,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     },
     "noticias": {
       "datos": {
         "fecha": "2027-01-01",
         "titulares": [
           {
-            "titulo": "Clima Hoy en Córdoba, el pronóstico del tiempo para este 1 enero 2027",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-cordoba-el-pronostico-del-tiempo-para-este-1-enero-2027/",
-            "fecha": "2027-01-01T04:20:05.000Z",
+            "titulo": "Precio del maíz en Rosario hoy 1 enero 2027",
+            "link": "https://www.infocampo.com.ar/precio-del-maiz-hoy-1-enero-2027/",
+            "fecha": "2027-01-01T14:06:39.000Z",
             "fuente": "Infocampo"
           },
           {
-            "titulo": "Clima hoy en Salta, el pronóstico del tiempo para este 1 enero 2027",
-            "link": "https://www.infocampo.com.ar/clima-hoy-en-salta-el-pronostico-del-tiempo-para-este-1-enero-2027/",
-            "fecha": "2027-01-01T04:10:05.000Z",
+            "titulo": "Precio del Trigo en Rosario hoy 1 enero 2027",
+            "link": "https://www.infocampo.com.ar/precio-del-trigo-hoy-1-enero-2027/",
+            "fecha": "2027-01-01T14:06:14.000Z",
             "fuente": "Infocampo"
           },
           {
             "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
             "link": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
-            "fecha": "2027-01-01T03:00:00.000Z",
+            "fecha": "2027-01-01T13:28:22.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Que sigan entrando en 2027 y sean felices a pesar de las noticias: Estas fueron los diez notas de Bichos de Campo más leídas en 2026",
-            "link": "https://bichosdecampo.com/que-sigan-entrando-en-2027-y-sean-felices-a-pesar-de-las-noticias-estas-fueron-los-diez-notas-de-bichos-de-campo-mas-leidas-en-2026/",
-            "fecha": "2026-12-31T22:36:57.000Z",
+            "titulo": "US$380 millones: la Rural calculó el dinero que en 2027 recuperarán los productores por la baja de retenciones que empieza hoy",
+            "link": "https://www.lanacion.com.ar/economia/campo/retenciones-segun-la-rural-la-baja-del-impuesto-permitira-a-los-productores-recuperar-us380-millones-nid31122026/",
+            "fecha": "2027-01-01T13:27:04.000Z",
+            "fuente": "La Nación Campo"
+          },
+          {
+            "titulo": "La banda del… Vermut Federal: Iniciaron un emprendimiento hace cuatro años, ya fueron premiados y ahora comenzaron a exportar a Chile y Uruguay",
+            "link": "https://bichosdecampo.com/la-banda-del-vermut-federal-iniciaron-un-emprendimiento-hace-cuatro-anos-ya-fueron-premiados-y-ahora-comenzaron-a-exportar-a-chile-y-uruguay/",
+            "fecha": "2027-01-01T12:41:38.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "Para tener en cuenta: Un solo gráfico para entender por qué los precios de los granos serían para llorar en circunstancias normales",
-            "link": "https://bichosdecampo.com/para-tener-en-cuenta-un-solo-grafico-para-entender-por-que-los-precios-de-los-granos-serian-para-llorar-en-circunstancias-normales/",
-            "fecha": "2026-12-31T21:04:01.000Z",
+            "titulo": "¿Sumar batatas a las quintas del Gran La Plata? El experto del INTA Sebastián Fajardo explica por qué resulta una buena alternativa para los quinteros",
+            "link": "https://bichosdecampo.com/sumar-batatas-a-las-quintas-del-gran-la-plata-el-experto-del-inta-sebastian-fajardo-explica-por-que-resulta-una-buena-alternativa-para-los-quinteros/",
+            "fecha": "2027-01-01T12:41:02.000Z",
             "fuente": "Bichos de Campo"
           },
           {
-            "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
-            "link": "https://www.clarin.com/rural/campo-lanzo-campana-solidaria-asistir-afectados-inundaciones-norte-pais_0_RwwlV2M0bo.html",
-            "fecha": "2026-12-31T19:53:09.000Z",
+            "titulo": "La industria de la maquinaria agrícola cierra un año por debajo de sus expectativas y apunta a no caer en ventas en 2027",
+            "link": "https://www.clarin.com/rural/industria-maquinaria-agricola-cierra-ano-debajo-expectativas-apunta-caer-ventas-2027_0_H8AA5eEmaO.html",
+            "fecha": "2027-01-01T10:08:04.000Z",
             "fuente": "Clarín Rural"
           },
           {
-            "titulo": "Retenciones: según la Rural, la baja del impuesto permitirá a los productores recuperar US$380 millones en 2027",
-            "link": "https://www.lanacion.com.ar/economia/campo/retenciones-segun-la-rural-la-baja-del-impuesto-permitira-a-los-productores-recuperar-us380-millones-nid31122026/",
-            "fecha": "2026-12-31T19:36:48.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "La liquidación del agro creció 183% interanual en diciembre y superó los US$30.000 millones en 2026",
-            "link": "https://www.todoagro.com.ar/la-liquidacion-del-agro-crecio-183-interanual-en-diciembre-y-supero-los-us30-000-millones-en-2026/",
-            "fecha": "2026-12-31T13:38:52.000Z",
-            "fuente": "TodoAgro"
+            "titulo": "El crédito al agro alcanzó un récord histórico, pero el 75% del financiamiento ya se toma en dólares",
+            "link": "https://www.clarin.com/rural/credito-agro-alcanzo-record-historico-75-financiamiento-toma-dolares_0_wBabgNeuuL.html",
+            "fecha": "2027-01-01T10:00:04.000Z",
+            "fuente": "Clarín Rural"
           }
         ],
         "errores": [
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     },
     "cbot": {
       "datos": {
@@ -363,7 +363,7 @@
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2027-01-01T04:54:27.871Z"
+      "obtenido": "2027-01-01T14:19:36.076Z"
     }
   }
 }
