@@ -26,7 +26,7 @@
           }
         }
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     },
     "matba": {
       "datos": {
@@ -94,7 +94,7 @@
           "oficial": {
             "compra": 1605,
             "venta": 1655,
-            "actualizado": "2026-12-30T21:05:00.000Z"
+            "actualizado": "2026-12-30T21:55:00.000Z"
           },
           "mayorista": {
             "compra": 1621,
@@ -104,53 +104,44 @@
           "mep": {
             "compra": 1641.4,
             "venta": 1667.5,
-            "actualizado": "2026-12-31T21:06:00.000Z"
+            "actualizado": "2027-01-01T01:21:00.000Z"
           },
           "ccl": {
             "compra": 1742.2,
             "venta": 1750.6,
-            "actualizado": "2026-12-31T21:06:00.000Z"
+            "actualizado": "2027-01-01T01:21:00.000Z"
           },
           "blue": {
             "compra": 1695,
             "venta": 1715,
-            "actualizado": "2026-12-31T21:06:00.000Z"
+            "actualizado": "2027-01-01T01:21:00.000Z"
           },
           "tarjeta": {
             "compra": 2086.5,
             "venta": 2151.5,
-            "actualizado": "2026-12-30T21:05:00.000Z"
+            "actualizado": "2026-12-30T21:55:00.000Z"
           },
           "cripto": {
-            "compra": 1746.34,
-            "venta": 1763.87,
-            "actualizado": "2026-12-31T21:06:00.000Z"
+            "compra": 1753.79,
+            "venta": 1768.75,
+            "actualizado": "2027-01-01T01:21:00.000Z"
           }
         }
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     },
     "clima": {
       "datos": {
-        "fecha": "2026-12-31",
+        "fecha": "2027-01-01",
         "localidades": [
           {
             "nombre": "Córdoba",
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-31",
-                "min": 13.6,
-                "max": 25.4,
-                "lluviaMm": 0,
-                "probLluvia": 0,
-                "codigo": 1,
-                "helada": false
-              },
-              {
                 "fecha": "2027-01-01",
                 "min": 16.5,
-                "max": 27.3,
+                "max": 27.6,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -158,37 +149,37 @@
               },
               {
                 "fecha": "2027-01-02",
-                "min": 17.1,
-                "max": 28.4,
+                "min": 17.2,
+                "max": 28.9,
                 "lluviaMm": 0,
-                "probLluvia": 3,
+                "probLluvia": 1,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 19,
-                "max": 30.3,
-                "lluviaMm": 4.3,
-                "probLluvia": 63,
-                "codigo": 96,
+                "min": 19.6,
+                "max": 31.7,
+                "lluviaMm": 3.4,
+                "probLluvia": 75,
+                "codigo": 55,
                 "helada": false
               },
               {
                 "fecha": "2027-01-04",
-                "min": 19.1,
-                "max": 32.5,
-                "lluviaMm": 0.6,
-                "probLluvia": 37,
-                "codigo": 51,
+                "min": 20.2,
+                "max": 31.5,
+                "lluviaMm": 1.2,
+                "probLluvia": 53,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2027-01-05",
-                "min": 21.5,
-                "max": 33.3,
+                "min": 21.8,
+                "max": 34,
                 "lluviaMm": 0,
-                "probLluvia": 29,
+                "probLluvia": 33,
                 "codigo": 2,
                 "helada": false
               },
@@ -196,13 +187,22 @@
                 "fecha": "2027-01-06",
                 "min": 20.9,
                 "max": 32.9,
-                "lluviaMm": 10.9,
+                "lluviaMm": 12.1,
+                "probLluvia": 87,
+                "codigo": 96,
+                "helada": false
+              },
+              {
+                "fecha": "2027-01-07",
+                "min": 20.7,
+                "max": 29.1,
+                "lluviaMm": 22.4,
                 "probLluvia": 81,
                 "codigo": 96,
                 "helada": false
               }
             ],
-            "lluviaTotal": 15.8,
+            "lluviaTotal": 39.099999999999994,
             "hayHelada": false
           },
           {
@@ -210,18 +210,9 @@
             "provincia": "Córdoba",
             "dias": [
               {
-                "fecha": "2026-12-31",
-                "min": 12.7,
-                "max": 25.1,
-                "lluviaMm": 0,
-                "probLluvia": 0,
-                "codigo": 1,
-                "helada": false
-              },
-              {
                 "fecha": "2027-01-01",
-                "min": 15.2,
-                "max": 26.6,
+                "min": 15.1,
+                "max": 27,
                 "lluviaMm": 0,
                 "probLluvia": 0,
                 "codigo": 3,
@@ -229,37 +220,37 @@
               },
               {
                 "fecha": "2027-01-02",
-                "min": 16.9,
-                "max": 27.6,
+                "min": 16.8,
+                "max": 28.1,
                 "lluviaMm": 0,
-                "probLluvia": 2,
+                "probLluvia": 0,
                 "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-03",
-                "min": 19,
-                "max": 29.3,
-                "lluviaMm": 0,
-                "probLluvia": 27,
-                "codigo": 3,
+                "min": 19.4,
+                "max": 30.4,
+                "lluviaMm": 1.7,
+                "probLluvia": 37,
+                "codigo": 95,
                 "helada": false
               },
               {
                 "fecha": "2027-01-04",
-                "min": 19.5,
-                "max": 31.6,
+                "min": 20.7,
+                "max": 31.3,
                 "lluviaMm": 0,
-                "probLluvia": 28,
-                "codigo": 2,
+                "probLluvia": 35,
+                "codigo": 3,
                 "helada": false
               },
               {
                 "fecha": "2027-01-05",
-                "min": 21.4,
-                "max": 32.4,
+                "min": 21.7,
+                "max": 32.8,
                 "lluviaMm": 0,
-                "probLluvia": 18,
+                "probLluvia": 24,
                 "codigo": 2,
                 "helada": false
               },
@@ -267,35 +258,56 @@
                 "fecha": "2027-01-06",
                 "min": 22.4,
                 "max": 33.1,
-                "lluviaMm": 11.6,
-                "probLluvia": 73,
+                "lluviaMm": 12.2,
+                "probLluvia": 79,
+                "codigo": 96,
+                "helada": false
+              },
+              {
+                "fecha": "2027-01-07",
+                "min": 21.1,
+                "max": 29.4,
+                "lluviaMm": 25,
+                "probLluvia": 78,
                 "codigo": 96,
                 "helada": false
               }
             ],
-            "lluviaTotal": 11.6,
+            "lluviaTotal": 38.9,
             "hayHelada": false
           }
         ],
         "errores": []
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     },
     "noticias": {
       "datos": {
-        "fecha": "2026-12-31",
+        "fecha": "2027-01-01",
         "titulares": [
+          {
+            "titulo": "Clima Hoy en Córdoba, el pronóstico del tiempo para este 1 enero 2027",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-cordoba-el-pronostico-del-tiempo-para-este-1-enero-2027/",
+            "fecha": "2027-01-01T04:20:05.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "Clima hoy en Salta, el pronóstico del tiempo para este 1 enero 2027",
+            "link": "https://www.infocampo.com.ar/clima-hoy-en-salta-el-pronostico-del-tiempo-para-este-1-enero-2027/",
+            "fecha": "2027-01-01T04:10:05.000Z",
+            "fuente": "Infocampo"
+          },
+          {
+            "titulo": "“Enorme potencial”: una cadena de alimentos de Vietnam empezó a comprar mozzarella de una pyme argentina",
+            "link": "https://www.lanacion.com.ar/economia/campo/enorme-potencial-una-cadena-de-alimentos-de-vietnam-empezo-a-comprar-mozzarella-de-una-pyme-nid01012027/",
+            "fecha": "2027-01-01T03:00:00.000Z",
+            "fuente": "La Nación Campo"
+          },
           {
             "titulo": "Que sigan entrando en 2027 y sean felices a pesar de las noticias: Estas fueron los diez notas de Bichos de Campo más leídas en 2026",
             "link": "https://bichosdecampo.com/que-sigan-entrando-en-2027-y-sean-felices-a-pesar-de-las-noticias-estas-fueron-los-diez-notas-de-bichos-de-campo-mas-leidas-en-2026/",
             "fecha": "2026-12-31T22:36:57.000Z",
             "fuente": "Bichos de Campo"
-          },
-          {
-            "titulo": "A 25 años del retorno de las retenciones: 2026 fue uno de los años con menor recaudación",
-            "link": "https://www.infocampo.com.ar/retenciones-tres-datos-alentadores-sobre-la-recaudacion-2026-a-horas-de-que-comience-la-rebaja-gradual/",
-            "fecha": "2026-12-31T21:14:22.000Z",
-            "fuente": "Infocampo"
           },
           {
             "titulo": "Para tener en cuenta: Un solo gráfico para entender por qué los precios de los granos serían para llorar en circunstancias normales",
@@ -304,33 +316,21 @@
             "fuente": "Bichos de Campo"
           },
           {
+            "titulo": "El campo lanzó una campaña solidaria para asistir a los afectados por las inundaciones en el norte del país",
+            "link": "https://www.clarin.com/rural/campo-lanzo-campana-solidaria-asistir-afectados-inundaciones-norte-pais_0_RwwlV2M0bo.html",
+            "fecha": "2026-12-31T19:53:09.000Z",
+            "fuente": "Clarín Rural"
+          },
+          {
             "titulo": "Retenciones: según la Rural, la baja del impuesto permitirá a los productores recuperar US$380 millones en 2027",
             "link": "https://www.lanacion.com.ar/economia/campo/retenciones-segun-la-rural-la-baja-del-impuesto-permitira-a-los-productores-recuperar-us380-millones-nid31122026/",
             "fecha": "2026-12-31T19:36:48.000Z",
             "fuente": "La Nación Campo"
           },
           {
-            "titulo": "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del mercado inmobiliario rural",
-            "link": "https://www.lanacion.com.ar/economia/campo/tenia-89-anos-murio-el-ingeniero-agronomo-que-fue-uno-de-los-pioneros-del-mercado-inmobiliario-rural-nid30122026/",
-            "fecha": "2026-12-31T19:08:38.000Z",
-            "fuente": "La Nación Campo"
-          },
-          {
-            "titulo": "Anuario 2026: las 10 notas más leídas del año en Infocampo",
-            "link": "https://www.infocampo.com.ar/anuario-2026-las-10-notas-mas-leidas-del-ano-en-infocampo/",
-            "fecha": "2026-12-31T18:13:25.000Z",
-            "fuente": "Infocampo"
-          },
-          {
             "titulo": "La liquidación del agro creció 183% interanual en diciembre y superó los US$30.000 millones en 2026",
             "link": "https://www.todoagro.com.ar/la-liquidacion-del-agro-crecio-183-interanual-en-diciembre-y-supero-los-us30-000-millones-en-2026/",
             "fecha": "2026-12-31T13:38:52.000Z",
-            "fuente": "TodoAgro"
-          },
-          {
-            "titulo": "La Región Núcleo terminó 2026 con un 22% menos de lluvias, pero diciembre dejó un vuelco: precipitaciones un 63% superiores a lo normal",
-            "link": "https://www.todoagro.com.ar/la-region-nucleo-termino-2026-con-un-22-menos-de-lluvias-pero-diciembre-dejo-un-vuelco-precipitaciones-un-63-superiores-a-lo-normal/",
-            "fecha": "2026-12-31T12:49:19.000Z",
             "fuente": "TodoAgro"
           }
         ],
@@ -338,7 +338,7 @@
           "Agrofy News: HTTP 403 en https://news.agrofy.com.ar/rss.xml"
         ]
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     },
     "cbot": {
       "datos": {
@@ -363,7 +363,7 @@
         "errores": [],
         "origen": "Yahoo Finance"
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     },
     "enso": {
       "datos": {
@@ -922,7 +922,7 @@
         },
         "fuente": "NOAA Climate Prediction Center"
       },
-      "obtenido": "2026-12-31T23:01:12.855Z"
+      "obtenido": "2027-01-01T04:54:27.871Z"
     }
   }
 }
